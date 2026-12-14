@@ -1,0 +1,98 @@
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      episode: { required: true }
+      mode: { type: choice, options: [test, full], default: test }
+permissions: { contents: read }
+concurrency: { group: "render-${{ inputs.episode }}-${{ inputs.mode }}" }
+env:
+  EP: ${{ inputs.episode }}
+  MODE: ${{ inputs.mode }}
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs: { matrix: "${{ steps.plan.outputs.matrix }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: '[[ "$EP" =~ ^[a-z0-9][a-z0-9-]+$ ]] && test -f "episodes/$EP/public/narration.mp3" && test -f "episodes/$EP/public/music.mp3" && test -f "episodes/$EP/public/sfx/ambience.mp3" && test -f assets/stamp.mp3'
+      - run: |
+          mkdir -p "episodes/$EP/public/sfx" && cp assets/stamp.mp3 "episodes/$EP/public/sfx/stamp.mp3"
+          cd "episodes/$EP" && python3 ../../scripts/captions.py
+      - id: plan
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, math, os
+          cap = json.load(open(f"episodes/{os.environ['EP']}/src/captions.json"))
+          d = math.ceil(cap["durationSec"] * 30)
+          if os.environ["MODE"] == "test":
+              w = [x["w"].lower().strip(",.!") for x in cap["words"]]
+              k = next((i for i in range(len(w) - 2) if w[i:i+3] == ["nice", "try", "potato"]), len(w) // 2)
+              c = min(int(cap["words"][k]["s"] * 30), d - 60)
+              ranges = [(0, 89), (c, c + 59)]
+          else:
+              s = math.ceil(d / 20)
+              ranges = [(i, min(d, i + s) - 1) for i in range(0, d, s)]
+          print("matrix=" + json.dumps([{"i": f"{i:02d}", "r": f"{a}-{b}"} for i, (a, b) in enumerate(ranges)]))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prepared
+          retention-days: 3
+          path: |
+            episodes/${{ inputs.episode }}/public
+            episodes/${{ inputs.episode }}/src/captions.json
+  render:
+    needs: prepare
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: { c: "${{ fromJSON(needs.prepare.outputs.matrix) }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: prepared, path: "episodes/${{ inputs.episode }}" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: "episodes/${{ inputs.episode }}/package-lock.json" }
+      - run: sudo apt-get update && sudo apt-get install -y fonts-montserrat
+      - env: { R: "${{ matrix.c.r }}", I: "${{ matrix.c.i }}" }
+        run: |
+          cd "episodes/$EP" && npm ci && npx tsc --noEmit
+          npx remotion render src/index.ts Main "../../part_$I.mp4" --frames="$R" --muted --gl=swangle --timeout=180000
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.c.i }}", path: "part_*.mp4", retention-days: 3 }
+  merge:
+    needs: [prepare, render]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: prepared, path: "episodes/${{ inputs.episode }}" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "part-*", merge-multiple: true, path: parts }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: "episodes/${{ inputs.episode }}/package-lock.json" }
+      - env: { MATRIX: "${{ needs.prepare.outputs.matrix }}" }
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          (cd "episodes/$EP" && npm ci)
+          if [ "$MODE" = test ]; then
+            i=0
+            for R in $(echo "$MATRIX" | jq -r '.[].r'); do
+              (cd "episodes/$EP" && npx remotion render src/index.ts Main "../../a_$i.wav" --frames="$R" --gl=swangle --timeout=180000)
+              echo "file 'a_$i.wav'" >> audio.txt; i=$((i+1))
+            done
+            ffmpeg -f concat -safe 0 -i audio.txt -c copy audio.wav
+          else
+            (cd "episodes/$EP" && npx remotion render src/index.ts Main ../../audio.wav --gl=swangle --timeout=180000)
+          fi
+          for f in parts/*.mp4; do echo "file '$f'"; done > list.txt
+          ffmpeg -f concat -safe 0 -i list.txt -i audio.wav -map 0:v -map 1:a -c:v copy \
+            -af loudnorm=I=-14:TP=-1:LRA=7 -ar 48000 -c:a aac -b:a 192k -shortest "$EP.mp4"
+      - if: inputs.mode == 'full'
+        run: cd "episodes/$EP" && npx remotion still src/index.ts Cover ../../cover.png --gl=swangle --timeout=180000
+      - if: inputs.mode == 'full'
+        run: python3 scripts/qc_video.py "$EP.mp4" --expect-size 1080x1920 --min-dur 55 --max-dur 75
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "${{ inputs.episode }}-mp4", path: "${{ inputs.episode }}.mp4\ncover.png", retention-days: 3 }

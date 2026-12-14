@@ -1,0 +1,26 @@
+{
+ "ambience": {
+  "prompt": "quiet old English town, soft wind, small birds, distant footsteps on dirt, faint wood creaks",
+  "seconds": 10
+ },
+ "snap": {
+  "prompt": "dry wooden stick snapping in half, single sharp crack",
+  "seconds": 1
+ },
+ "chop": {
+  "prompt": "small knife cutting a notch into a wooden stick, quick wood chip scrape",
+  "seconds": 0.8
+ },
+ "clack": {
+  "prompt": "two pieces of wood fitting together with a firm click, single hit",
+  "seconds": 0.8
+ },
+ "whoosh": {
+  "prompt": "fast cartoon air whoosh",
+  "seconds": 0.8
+ },
+ "fire": {
+  "prompt": "large wood fire catching and roaring, loud crackling flames, a few falling timbers",
+  "seconds": 4
+ }
+}

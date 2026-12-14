@@ -1,0 +1,881 @@
+{
+ "topic": "split tally sticks",
+ "aliases": [
+  "tally stick",
+  "stock and foil",
+  "exchequer tally"
+ ],
+ "shots": [
+  {
+   "cue": "He is snapping",
+   "set": "town",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "coat": "#c9962e",
+     "hat": "cap",
+     "act": "work",
+     "face": "neutral"
+    }
+   ],
+   "hi": "half",
+   "sfx": "snap",
+   "prop": {
+    "name": "snap",
+    "at": [
+     0,
+     0.92,
+     0.5
+    ]
+   }
+  },
+  {
+   "cue": "In medieval England",
+   "set": "town",
+   "cam": {
+    "size": "wide",
+    "move": "crane"
+   },
+   "cast": [
+    {
+     "at": [
+      -1.3,
+      0,
+      0
+     ],
+     "coat": "#8c2f4a",
+     "hat": "top",
+     "act": "walk"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      -0.6
+     ],
+     "coat": "#4f7f63",
+     "hat": "none",
+     "act": "walk"
+    }
+   ],
+   "hi": "medieval"
+  },
+  {
+   "cue": "the king's treasury",
+   "set": "treasury",
+   "cam": {
+    "size": "wide",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0.5,
+      0,
+      0
+     ],
+     "coat": "#c9962e",
+     "hat": "cap",
+     "act": "work",
+     "face": "smug"
+    }
+   ],
+   "hi": "sticks"
+  },
+  {
+   "cue": "A clerk cuts",
+   "set": "treasury",
+   "cam": {
+    "size": "prop",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      -1.0
+     ],
+     "coat": "#c9962e",
+     "hat": "cap",
+     "act": "work",
+     "face": "smug"
+    }
+   ],
+   "hi": "notches",
+   "sfx": "chop",
+   "prop": {
+    "name": "notch",
+    "at": [
+     0,
+     1.2,
+     0.4
+    ],
+    "s": 1.15
+   }
+  },
+  {
+   "cue": "one size for",
+   "set": "treasury",
+   "cam": {
+    "size": "prop",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      -1.0
+     ],
+     "coat": "#c9962e",
+     "hat": "cap",
+     "act": "point"
+    }
+   ],
+   "hi": "size",
+   "prop": {
+    "name": "notch",
+    "at": [
+     0,
+     1.2,
+     0.4
+    ],
+    "s": 1.15,
+    "full": true
+   }
+  },
+  {
+   "cue": "Then he splits",
+   "set": "treasury",
+   "cam": {
+    "size": "prop",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.9,
+      0,
+      -1.0
+     ],
+     "coat": "#c9962e",
+     "hat": "cap",
+     "act": "work",
+     "face": "smug"
+    }
+   ],
+   "hi": "splits",
+   "sfx": "snap",
+   "prop": {
+    "name": "split",
+    "at": [
+     0,
+     1.2,
+     0.4
+    ],
+    "s": 1.1
+   }
+  },
+  {
+   "cue": "One half goes",
+   "set": "treasury",
+   "cam": {
+    "size": "medium",
+    "move": "track"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.7,
+      0,
+      0
+     ],
+     "coat": "#c9962e",
+     "hat": "cap",
+     "act": "point"
+    },
+    {
+     "at": [
+      0.9,
+      0,
+      0
+     ],
+     "coat": "#8c2f4a",
+     "hat": "top"
+    }
+   ],
+   "hi": "half",
+   "prop": {
+    "name": "stock",
+    "at": [
+     -0.5,
+     1.0,
+     0.5
+    ],
+    "to": [
+     0.6,
+     1.0,
+     0.5
+    ],
+    "s": 0.5
+   }
+  },
+  {
+   "cue": "who handed over",
+   "set": "treasury",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "coat": "#8c2f4a",
+     "hat": "top",
+     "act": "work",
+     "face": "happy"
+    }
+   ],
+   "hi": "money",
+   "prop": {
+    "name": "stock",
+    "at": [
+     0,
+     0.9,
+     0.55
+    ],
+    "s": 0.45
+   }
+  },
+  {
+   "cue": "The other half",
+   "set": "treasury",
+   "cam": {
+    "size": "medium",
+    "move": "push",
+    "x": 1.6
+   },
+   "cast": [
+    {
+     "at": [
+      1.0,
+      0,
+      0
+     ],
+     "coat": "#c9962e",
+     "hat": "cap",
+     "act": "point"
+    }
+   ],
+   "hi": "locked",
+   "sfx": "clack",
+   "prop": {
+    "name": "foil",
+    "at": [
+     0.9,
+     1.0,
+     0.5
+    ],
+    "to": [
+     2.5,
+     0.95,
+     -0.6
+    ],
+    "s": 0.5
+   }
+  },
+  {
+   "cue": "His neighbour laughs",
+   "set": "town",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0.5,
+      0,
+      0
+     ],
+     "coat": "#4f7f63",
+     "hat": "none",
+     "act": "laugh",
+     "face": "happy"
+    },
+    {
+     "at": [
+      -0.8,
+      0,
+      0
+     ],
+     "coat": "#c9962e",
+     "hat": "cap",
+     "face": "neutral"
+    }
+   ]
+  },
+  {
+   "cue": "You keep a fortune",
+   "set": "town",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.5,
+      0,
+      0
+     ],
+     "coat": "#4f7f63",
+     "hat": "none",
+     "act": "laugh",
+     "face": "happy"
+    },
+    {
+     "at": [
+      0.8,
+      0,
+      0
+     ],
+     "coat": "#c9962e",
+     "hat": "cap",
+     "face": "neutral"
+    }
+   ],
+   "hi": "firewood"
+  },
+  {
+   "cue": "But years later",
+   "set": "workshop",
+   "cam": {
+    "size": "wide",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "coat": "#8c2f4a",
+     "hat": "top",
+     "act": "walk",
+     "face": "smug"
+    }
+   ]
+  },
+  {
+   "cue": "a greedy lender wants",
+   "set": "workshop",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "coat": "#8c2f4a",
+     "hat": "top",
+     "act": "work",
+     "face": "smug"
+    }
+   ],
+   "hi": "money"
+  },
+  {
+   "cue": "So he carves",
+   "set": "workshop",
+   "cam": {
+    "size": "prop",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      -1.0
+     ],
+     "coat": "#8c2f4a",
+     "hat": "top",
+     "act": "work",
+     "face": "smug"
+    }
+   ],
+   "hi": "extra",
+   "sfx": "chop",
+   "prop": {
+    "name": "stock",
+    "at": [
+     0,
+     1.2,
+     0.4
+    ],
+    "s": 1.15,
+    "extra": 3
+   }
+  },
+  {
+   "cue": "The Inspector asks",
+   "set": "treasury",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "who": "inspector",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "act": "point"
+    },
+    {
+     "at": [
+      1.0,
+      0,
+      -0.4
+     ],
+     "coat": "#8c2f4a",
+     "hat": "top"
+    },
+    {
+     "at": [
+      -1.0,
+      0,
+      -0.3
+     ],
+     "coat": "#c9962e",
+     "hat": "cap"
+    }
+   ],
+   "hi": "Inspector"
+  },
+  {
+   "cue": "He does not count",
+   "set": "treasury",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "who": "inspector",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "face": "smug"
+    }
+   ],
+   "hi": "count"
+  },
+  {
+   "cue": "He just pushes",
+   "set": "treasury",
+   "cam": {
+    "size": "prop",
+    "move": "track"
+   },
+   "cast": [
+    {
+     "who": "inspector",
+     "at": [
+      -0.8,
+      0,
+      -1.0
+     ],
+     "act": "work"
+    },
+    {
+     "at": [
+      0.9,
+      0,
+      -1.0
+     ],
+     "coat": "#8c2f4a",
+     "hat": "top",
+     "face": "shocked"
+    }
+   ],
+   "hi": "pushes",
+   "sfx": "clack",
+   "prop": {
+    "name": "pair",
+    "at": [
+     0,
+     1.2,
+     0.4
+    ],
+    "s": 1.1
+   }
+  },
+  {
+   "cue": "You see a split",
+   "set": "treasury",
+   "cam": {
+    "size": "close",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "who": "inspector",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "act": "point",
+     "face": "smug"
+    }
+   ]
+  },
+  {
+   "cue": "breaks the same way twice",
+   "set": "treasury",
+   "cam": {
+    "size": "prop",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "who": "inspector",
+     "at": [
+      -0.9,
+      0,
+      -1.2
+     ],
+     "act": "point",
+     "face": "smug"
+    }
+   ],
+   "hi": "twice",
+   "prop": {
+    "name": "twice",
+    "at": [
+     0,
+     1.2,
+     0.4
+    ],
+    "s": 0.95
+   }
+  },
+  {
+   "cue": "Every bump fits",
+   "set": "treasury",
+   "cam": {
+    "size": "prop",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "who": "inspector",
+     "at": [
+      -0.9,
+      0,
+      -1.2
+     ],
+     "face": "smug"
+    }
+   ],
+   "hi": "bump",
+   "prop": {
+    "name": "bump",
+    "at": [
+     0,
+     1.2,
+     0.4
+    ],
+    "s": 1.1
+   }
+  },
+  {
+   "cue": "like a torn ticket",
+   "set": "treasury",
+   "cam": {
+    "size": "prop",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "who": "inspector",
+     "at": [
+      -0.9,
+      0,
+      -1.2
+     ],
+     "face": "smug"
+    }
+   ],
+   "hi": "ticket",
+   "prop": {
+    "name": "ticket",
+    "at": [
+     0,
+     1.2,
+     0.4
+    ],
+    "s": 1.1
+   }
+  },
+  {
+   "cue": "The fake notches stick",
+   "set": "treasury",
+   "cam": {
+    "size": "prop",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0.9,
+      0,
+      -1.2
+     ],
+     "coat": "#8c2f4a",
+     "hat": "top",
+     "face": "shocked"
+    }
+   ],
+   "hi": "nothing",
+   "sfx": "whoosh",
+   "prop": {
+    "name": "fake",
+    "at": [
+     0,
+     1.2,
+     0.4
+    ],
+    "s": 1.1
+   }
+  },
+  {
+   "cue": "Nice try potato",
+   "set": "treasury",
+   "cam": {
+    "size": "medium",
+    "move": "punch"
+   },
+   "cast": [
+    {
+     "at": [
+      0.7,
+      0,
+      0
+     ],
+     "coat": "#8c2f4a",
+     "hat": "top",
+     "act": "panic",
+     "face": "shocked"
+    },
+    {
+     "who": "inspector",
+     "at": [
+      -0.8,
+      0,
+      0
+     ],
+     "act": "point",
+     "face": "smug"
+    }
+   ],
+   "sfx": "stamp",
+   "prop": {
+    "name": "caught",
+    "at": [
+     0,
+     1.5,
+     1.2
+    ],
+    "s": 1.0
+   }
+  },
+  {
+   "cue": "In 1834 workmen burn",
+   "set": "cellar",
+   "cam": {
+    "size": "wide",
+    "move": "crane"
+   },
+   "cast": [
+    {
+     "at": [
+      -1.0,
+      0,
+      0
+     ],
+     "coat": "#6a5a4a",
+     "hat": "cap",
+     "act": "work",
+     "face": "happy"
+    },
+    {
+     "at": [
+      0.8,
+      0,
+      0
+     ],
+     "coat": "#6a5a4a",
+     "hat": "cap",
+     "act": "work",
+     "face": "shocked"
+    }
+   ],
+   "hi": "1834"
+  },
+  {
+   "cue": "two cartloads of useless",
+   "set": "cellar",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.9,
+      0,
+      0
+     ],
+     "coat": "#6a5a4a",
+     "hat": "cap",
+     "act": "work",
+     "face": "shocked"
+    },
+    {
+     "at": [
+      0.9,
+      0,
+      0
+     ],
+     "coat": "#6a5a4a",
+     "hat": "cap",
+     "act": "point",
+     "face": "shocked"
+    }
+   ],
+   "hi": "cartloads",
+   "sfx": "whoosh"
+  },
+  {
+   "cue": "The flames take most",
+   "set": "fire",
+   "cam": {
+    "size": "wide",
+    "move": "crane"
+   },
+   "cast": [
+    {
+     "at": [
+      -1.4,
+      0,
+      0
+     ],
+     "coat": "#6a5a4a",
+     "hat": "cap",
+     "act": "panic",
+     "face": "shocked"
+    },
+    {
+     "at": [
+      1.2,
+      0,
+      0.3
+     ],
+     "coat": "#c9962e",
+     "hat": "cap",
+     "act": "panic",
+     "face": "shocked"
+    }
+   ],
+   "hi": "flames",
+   "sfx": "fire"
+  },
+  {
+   "cue": "Need proof nobody can",
+   "set": "town",
+   "cam": {
+    "size": "wide",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "who": "inspector",
+     "at": [
+      -0.7,
+      0,
+      0
+     ],
+     "face": "happy"
+    },
+    {
+     "at": [
+      0.7,
+      0,
+      0
+     ],
+     "coat": "#c9962e",
+     "hat": "cap",
+     "act": "laugh",
+     "face": "happy"
+    }
+   ],
+   "hi": "proof"
+  },
+  {
+   "cue": "Snap a perfectly good",
+   "set": "town",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "coat": "#c9962e",
+     "hat": "cap",
+     "act": "work",
+     "face": "neutral"
+    }
+   ],
+   "hi": "half",
+   "sfx": "snap",
+   "prop": {
+    "name": "snap",
+    "at": [
+     0,
+     0.92,
+     0.5
+    ]
+   }
+  }
+ ]
+}
