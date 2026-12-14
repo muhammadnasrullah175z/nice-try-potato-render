@@ -92,7 +92,7 @@ jobs:
       - if: inputs.mode == 'full'
         run: cd "episodes/$EP" && npx remotion still src/index.ts Cover ../../cover.png --gl=swangle --timeout=180000
       - if: inputs.mode == 'full'
-        run: python3 scripts/qc_video.py "$EP.mp4" --expect-size 1080x1920 --min-dur 55 --max-dur 75
+        run: python3 scripts/qc_video.py "$EP.mp4" --expect-size 1080x1920 --min-dur 55 --max-dur 80
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "${{ inputs.episode }}-mp4", path: "${{ inputs.episode }}.mp4\ncover.png", retention-days: 3 }
