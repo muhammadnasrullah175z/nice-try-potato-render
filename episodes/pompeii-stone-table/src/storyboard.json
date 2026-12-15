@@ -1,0 +1,1109 @@
+{
+ "topic": "mensa ponderaria",
+ "aliases": [
+  "pompeii stone table",
+  "pompeii measuring table",
+  "roman grain measures",
+  "stone table that caught every short measure"
+ ],
+ "shots": [
+  {
+   "cue": "A man pours",
+   "set": "stone",
+   "cam": {
+    "size": "medium",
+    "move": "drift"
+   },
+   "cast": [
+    {
+     "at": [
+      0.2,
+      0,
+      0
+     ],
+     "who": "inspector",
+     "act": "work",
+     "face": "smug"
+    },
+    {
+     "at": [
+      -2.0,
+      0,
+      0.3
+     ],
+     "coat": "#d9a441",
+     "hat": "beanie",
+     "hatColor": "#e8d9b0",
+     "face": "shocked"
+    }
+   ],
+   "hi": "grain",
+   "sfx": "pour"
+  },
+  {
+   "cue": "grain into a hole",
+   "set": "stone",
+   "cam": {
+    "size": "macro",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.48,
+      0,
+      0
+     ],
+     "who": "inspector",
+     "act": "work",
+     "face": "smug"
+    }
+   ],
+   "hi": "hole"
+  },
+  {
+   "cue": "in a stone table",
+   "set": "forum",
+   "cam": {
+    "size": "wide",
+    "move": "crane"
+   },
+   "cast": [
+    {
+     "at": [
+      -1,
+      0,
+      0
+     ],
+     "who": "inspector",
+     "act": "point",
+     "face": "smug"
+    },
+    {
+     "at": [
+      1.8,
+      0,
+      0.0
+     ],
+     "coat": "#3a67de",
+     "face": "shocked",
+     "act": "walk",
+     "hat": "cap",
+     "hatColor": "#2b2630"
+    },
+    {
+     "at": [
+      3.4,
+      0,
+      0.4
+     ],
+     "coat": "#4f8f7a",
+     "hat": "top",
+     "hatColor": "#2b2630",
+     "face": "happy",
+     "act": "laugh"
+    }
+   ],
+   "hi": "stone"
+  },
+  {
+   "cue": "This is Pompeii",
+   "set": "forum",
+   "cam": {
+    "size": "high",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      1
+     ],
+     "who": "inspector",
+     "act": "point",
+     "face": "smug"
+    },
+    {
+     "at": [
+      -2.4,
+      0,
+      0.0
+     ],
+     "coat": "#7a5232",
+     "face": "happy",
+     "act": "walk"
+    },
+    {
+     "at": [
+      1.6,
+      0,
+      0.5
+     ],
+     "coat": "#5e8f6b",
+     "face": "happy",
+     "act": "walk",
+     "hat": "bowler",
+     "hatColor": "#5d3d25"
+    },
+    {
+     "at": [
+      3,
+      0,
+      0.0
+     ],
+     "coat": "#d96c3b",
+     "face": "happy",
+     "act": "walk",
+     "hat": "beanie",
+     "hatColor": "#3a67de"
+    },
+    {
+     "at": [
+      -1,
+      0,
+      -1
+     ],
+     "coat": "#b3262e",
+     "hat": "helmet",
+     "hatColor": "#c9a227",
+     "face": "smug"
+    }
+   ],
+   "hi": "Pompeii"
+  },
+  {
+   "cue": "One merchant sells",
+   "set": "stall",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "coat": "#8c2f4a",
+     "hat": "bowler",
+     "hatColor": "#3b2a1a",
+     "act": "point",
+     "face": "smug"
+    },
+    {
+     "at": [
+      1.6,
+      0,
+      1.8
+     ],
+     "coat": "#d9a441",
+     "hat": "beanie",
+     "hatColor": "#e8d9b0",
+     "face": "shocked"
+    }
+   ],
+   "hi": "merchant"
+  },
+  {
+   "cue": "from a scoop",
+   "set": "stall",
+   "cam": {
+    "size": "macro",
+    "move": "pull"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.7,
+      0,
+      0
+     ],
+     "coat": "#8c2f4a",
+     "hat": "bowler",
+     "hatColor": "#3b2a1a",
+     "act": "work",
+     "face": "smug"
+    }
+   ],
+   "hi": "scoop"
+  },
+  {
+   "cue": "that holds too little",
+   "set": "home",
+   "cam": {
+    "size": "close",
+    "move": "track"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.6,
+      0,
+      0
+     ],
+     "coat": "#c8553d",
+     "face": "shocked"
+    }
+   ],
+   "hi": "little"
+  },
+  {
+   "cue": "Short scoops steal bread",
+   "set": "home",
+   "cam": {
+    "size": "medium",
+    "move": "pull"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.5,
+      0,
+      0
+     ],
+     "coat": "#c8553d",
+     "face": "angry",
+     "act": "point"
+    },
+    {
+     "at": [
+      0.7,
+      0,
+      0
+     ],
+     "coat": "#e6c15a",
+     "hat": "beanie",
+     "hatColor": "#4f8f7a",
+     "face": "shocked",
+     "act": "panic"
+    }
+   ],
+   "hi": "bread"
+  },
+  {
+   "cue": "The crowd laughs",
+   "set": "forum",
+   "cam": {
+    "size": "wide",
+    "move": "drift"
+   },
+   "cast": [
+    {
+     "at": [
+      -3.2,
+      0,
+      0.0
+     ],
+     "coat": "#3a67de",
+     "face": "happy",
+     "act": "laugh",
+     "hat": "cap",
+     "hatColor": "#2b2630"
+    },
+    {
+     "at": [
+      -1.9,
+      0,
+      0.5
+     ],
+     "coat": "#7a5232",
+     "face": "happy",
+     "act": "laugh"
+    },
+    {
+     "at": [
+      -0.6,
+      0,
+      0.0
+     ],
+     "coat": "#5e8f6b",
+     "face": "happy",
+     "act": "laugh",
+     "hat": "bowler",
+     "hatColor": "#5d3d25"
+    },
+    {
+     "at": [
+      0.9,
+      0,
+      0.5
+     ],
+     "coat": "#d96c3b",
+     "face": "happy",
+     "act": "laugh",
+     "hat": "beanie",
+     "hatColor": "#3a67de"
+    },
+    {
+     "at": [
+      2.3,
+      0,
+      0.0
+     ],
+     "coat": "#8a6fb5",
+     "face": "happy",
+     "act": "laugh",
+     "hat": "top",
+     "hatColor": "#2b2630"
+    },
+    {
+     "at": [
+      3.6,
+      0,
+      0.5
+     ],
+     "coat": "#c9962e",
+     "face": "happy",
+     "act": "laugh",
+     "hat": "cap",
+     "hatColor": "#7a5232"
+    },
+    {
+     "at": [
+      0,
+      0,
+      1.3
+     ],
+     "who": "inspector",
+     "face": "neutral"
+    }
+   ]
+  },
+  {
+   "cue": "Who tests grain",
+   "set": "forum",
+   "cam": {
+    "size": "close",
+    "move": "whip"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "coat": "#4f8f7a",
+     "hat": "top",
+     "hatColor": "#2b2630",
+     "act": "laugh",
+     "face": "happy"
+    }
+   ],
+   "hi": "rock"
+  },
+  {
+   "cue": "But it gets weirder",
+   "set": "stone",
+   "cam": {
+    "size": "low",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "who": "inspector",
+     "act": "point",
+     "face": "smug"
+    }
+   ],
+   "hi": "weirder",
+   "sfx": "whoosh"
+  },
+  {
+   "cue": "Officials order this table",
+   "set": "forum",
+   "cam": {
+    "size": "medium",
+    "move": "track"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.9,
+      0,
+      0
+     ],
+     "coat": "#b3262e",
+     "hat": "helmet",
+     "hatColor": "#c9a227",
+     "act": "point",
+     "face": "smug"
+    },
+    {
+     "at": [
+      0.9,
+      0,
+      0
+     ],
+     "coat": "#2d5aa8",
+     "hat": "helmet",
+     "hatColor": "#c9a227",
+     "act": "work",
+     "face": "angry"
+    }
+   ],
+   "hi": "Officials"
+  },
+  {
+   "cue": "It has nine round holes",
+   "set": "stone",
+   "cam": {
+    "size": "high",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      -0.3
+     ],
+     "who": "inspector",
+     "act": "point",
+     "face": "happy"
+    }
+   ],
+   "hi": "nine"
+  },
+  {
+   "cue": "Each hole is a different",
+   "set": "stone",
+   "cam": {
+    "size": "macro",
+    "move": "track"
+   },
+   "cast": [
+    {
+     "at": [
+      0.5,
+      0,
+      0
+     ],
+     "who": "inspector",
+     "act": "work",
+     "face": "smug"
+    }
+   ],
+   "hi": "different"
+  },
+  {
+   "cue": "matched to Rome",
+   "set": "forum",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.8,
+      0,
+      0
+     ],
+     "coat": "#b3262e",
+     "hat": "helmet",
+     "hatColor": "#c9a227",
+     "act": "point",
+     "face": "smug"
+    },
+    {
+     "at": [
+      0.8,
+      0,
+      0
+     ],
+     "coat": "#2d5aa8",
+     "hat": "helmet",
+     "hatColor": "#c9a227",
+     "face": "happy"
+    }
+   ],
+   "hi": "Rome"
+  },
+  {
+   "cue": "Under every hole",
+   "set": "stone",
+   "cam": {
+    "size": "macro",
+    "move": "crane"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "who": "inspector",
+     "act": "point",
+     "face": "smug"
+    }
+   ],
+   "hi": "gap"
+  },
+  {
+   "cue": "Fill your measure",
+   "set": "stall",
+   "cam": {
+    "size": "medium",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "coat": "#d9a441",
+     "hat": "beanie",
+     "hatColor": "#e8d9b0",
+     "act": "work",
+     "face": "happy"
+    }
+   ],
+   "hi": "measure"
+  },
+  {
+   "cue": "then tip it in",
+   "set": "stone",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.48,
+      0,
+      0
+     ],
+     "coat": "#d9a441",
+     "hat": "beanie",
+     "hatColor": "#e8d9b0",
+     "act": "work",
+     "face": "happy"
+    }
+   ],
+   "hi": "tip"
+  },
+  {
+   "cue": "An order carved",
+   "set": "forum",
+   "cam": {
+    "size": "medium",
+    "move": "pull"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.9,
+      0,
+      0
+     ],
+     "coat": "#b3262e",
+     "hat": "helmet",
+     "hatColor": "#c9a227",
+     "act": "work",
+     "face": "angry"
+    },
+    {
+     "at": [
+      0.9,
+      0,
+      0
+     ],
+     "coat": "#2d5aa8",
+     "hat": "helmet",
+     "hatColor": "#c9a227",
+     "act": "work",
+     "face": "smug"
+    }
+   ],
+   "hi": "order"
+  },
+  {
+   "cue": "The crooked merchant swaggers",
+   "set": "forum",
+   "cam": {
+    "size": "wide",
+    "move": "track"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "coat": "#8c2f4a",
+     "hat": "bowler",
+     "hatColor": "#3b2a1a",
+     "act": "walk",
+     "face": "smug"
+    },
+    {
+     "at": [
+      -2.6,
+      0,
+      0.0
+     ],
+     "coat": "#5e8f6b",
+     "face": "shocked",
+     "act": "idle",
+     "hat": "bowler",
+     "hatColor": "#5d3d25"
+    },
+    {
+     "at": [
+      2.6,
+      0,
+      0.5
+     ],
+     "coat": "#d96c3b",
+     "face": "shocked",
+     "act": "idle",
+     "hat": "beanie",
+     "hatColor": "#3a67de"
+    }
+   ],
+   "hi": "crooked"
+  },
+  {
+   "cue": "He fills it",
+   "set": "stall",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "coat": "#8c2f4a",
+     "hat": "bowler",
+     "hatColor": "#3b2a1a",
+     "act": "work",
+     "face": "smug"
+    }
+   ],
+   "hi": "brim"
+  },
+  {
+   "cue": "He tips it in",
+   "set": "stone",
+   "cam": {
+    "size": "medium",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.48,
+      0,
+      0
+     ],
+     "coat": "#8c2f4a",
+     "hat": "bowler",
+     "hatColor": "#3b2a1a",
+     "act": "work",
+     "face": "smug"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      0.3
+     ],
+     "who": "inspector",
+     "act": "point",
+     "face": "smug"
+    }
+   ],
+   "hi": "tips",
+   "sfx": "pour"
+  },
+  {
+   "cue": "The grain sinks",
+   "set": "stone",
+   "cam": {
+    "size": "macro",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.48,
+      0,
+      0
+     ],
+     "coat": "#8c2f4a",
+     "hat": "bowler",
+     "hatColor": "#3b2a1a",
+     "act": "work",
+     "face": "smug"
+    }
+   ],
+   "hi": "sinks"
+  },
+  {
+   "cue": "The hole is not full",
+   "set": "forum",
+   "cam": {
+    "size": "face",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "who": "inspector",
+     "face": "smug"
+    }
+   ],
+   "hi": "full"
+  },
+  {
+   "cue": "You see a hole",
+   "set": "stone",
+   "cam": {
+    "size": "high",
+    "move": "drift"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      -0.3
+     ],
+     "who": "inspector",
+     "act": "point",
+     "face": "happy"
+    }
+   ],
+   "hi": "shrinks"
+  },
+  {
+   "cue": "It is like a ruler",
+   "set": "forum",
+   "cam": {
+    "size": "low",
+    "move": "pull",
+    "x": 2.0
+   },
+   "cast": [
+    {
+     "at": [
+      2.2,
+      0,
+      0.8
+     ],
+     "who": "inspector",
+     "act": "point",
+     "face": "happy"
+    }
+   ],
+   "hi": "ruler"
+  },
+  {
+   "cue": "Nice try potato",
+   "set": "stone",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0.8,
+      0,
+      0
+     ],
+     "coat": "#8c2f4a",
+     "hat": "bowler",
+     "hatColor": "#3b2a1a",
+     "act": "panic",
+     "face": "shocked"
+    },
+    {
+     "at": [
+      -0.8,
+      0,
+      0
+     ],
+     "who": "inspector",
+     "act": "point",
+     "face": "smug"
+    }
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "cue": "The crowd roars",
+   "set": "forum",
+   "cam": {
+    "size": "wide",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      -3.2,
+      0,
+      0.0
+     ],
+     "coat": "#d96c3b",
+     "face": "happy",
+     "act": "laugh",
+     "hat": "beanie",
+     "hatColor": "#3a67de"
+    },
+    {
+     "at": [
+      -1.9,
+      0,
+      0.5
+     ],
+     "coat": "#8a6fb5",
+     "face": "happy",
+     "act": "laugh",
+     "hat": "top",
+     "hatColor": "#2b2630"
+    },
+    {
+     "at": [
+      -0.6,
+      0,
+      0.0
+     ],
+     "coat": "#c9962e",
+     "face": "happy",
+     "act": "laugh",
+     "hat": "cap",
+     "hatColor": "#7a5232"
+    },
+    {
+     "at": [
+      0.9,
+      0,
+      0.5
+     ],
+     "coat": "#3a67de",
+     "face": "happy",
+     "act": "laugh",
+     "hat": "cap",
+     "hatColor": "#2b2630"
+    },
+    {
+     "at": [
+      2.3,
+      0,
+      0.0
+     ],
+     "coat": "#7a5232",
+     "face": "happy",
+     "act": "laugh"
+    },
+    {
+     "at": [
+      3.6,
+      0,
+      0.5
+     ],
+     "coat": "#5e8f6b",
+     "face": "happy",
+     "act": "laugh",
+     "hat": "bowler",
+     "hatColor": "#5d3d25"
+    },
+    {
+     "at": [
+      0,
+      0,
+      1.3
+     ],
+     "who": "inspector",
+     "act": "laugh",
+     "face": "happy"
+    }
+   ],
+   "sfx": "clap"
+  },
+  {
+   "cue": "In 1816 diggers pull",
+   "set": "dig",
+   "cam": {
+    "size": "medium",
+    "move": "track"
+   },
+   "cast": [
+    {
+     "at": [
+      -1.4,
+      0,
+      0
+     ],
+     "coat": "#6b7f8f",
+     "hat": "cap",
+     "hatColor": "#4a3a2c",
+     "act": "work",
+     "face": "happy"
+    },
+    {
+     "at": [
+      1.4,
+      0,
+      0
+     ],
+     "coat": "#9a7b4f",
+     "hat": "bowler",
+     "hatColor": "#2b2630",
+     "act": "work",
+     "face": "angry"
+    }
+   ],
+   "hi": "diggers",
+   "sfx": "thud"
+  },
+  {
+   "cue": "Seventeen centuries earlier",
+   "set": "dusk",
+   "cam": {
+    "size": "wide",
+    "move": "crane"
+   },
+   "cast": [
+    {
+     "at": [
+      -2.4,
+      0,
+      0.0
+     ],
+     "coat": "#7a5232",
+     "face": "shocked",
+     "act": "walk"
+    },
+    {
+     "at": [
+      0.2,
+      0,
+      0.5
+     ],
+     "coat": "#5e8f6b",
+     "face": "shocked",
+     "act": "walk",
+     "hat": "bowler",
+     "hatColor": "#5d3d25"
+    },
+    {
+     "at": [
+      2.2,
+      0,
+      0.0
+     ],
+     "coat": "#d96c3b",
+     "face": "shocked",
+     "act": "walk",
+     "hat": "beanie",
+     "hatColor": "#3a67de"
+    }
+   ],
+   "hi": "centuries"
+  },
+  {
+   "cue": "Vesuvius buries Pompeii",
+   "set": "dusk",
+   "cam": {
+    "size": "low",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      -1.4,
+      0,
+      0
+     ],
+     "coat": "#4f8f7a",
+     "hat": "top",
+     "hatColor": "#2b2630",
+     "act": "panic",
+     "face": "shocked"
+    },
+    {
+     "at": [
+      1.2,
+      0,
+      0.0
+     ],
+     "coat": "#8a6fb5",
+     "face": "shocked",
+     "act": "panic",
+     "hat": "top",
+     "hatColor": "#2b2630"
+    }
+   ],
+   "hi": "Vesuvius",
+   "sfx": "rumble",
+   "payoff": true
+  },
+  {
+   "cue": "Its holes still wait",
+   "set": "dig",
+   "cam": {
+    "size": "wide",
+    "move": "pull"
+   },
+   "cast": [
+    {
+     "at": [
+      -2.1,
+      0,
+      0.5
+     ],
+     "coat": "#6b7f8f",
+     "hat": "cap",
+     "hatColor": "#4a3a2c",
+     "act": "laugh",
+     "face": "happy"
+    },
+    {
+     "at": [
+      2.1,
+      0,
+      0.5
+     ],
+     "coat": "#9a7b4f",
+     "hat": "bowler",
+     "hatColor": "#2b2630",
+     "act": "laugh",
+     "face": "happy"
+    },
+    {
+     "at": [
+      0,
+      0,
+      -0.3
+     ],
+     "who": "inspector",
+     "face": "happy"
+    }
+   ],
+   "hi": "holes"
+  }
+ ]
+}

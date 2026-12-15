@@ -1,0 +1,26 @@
+{
+ "ambience": {
+  "prompt": "busy Roman market square in the open air, distant crowd murmur, footsteps on stone paving, wind, a few birds",
+  "seconds": 10
+ },
+ "pour": {
+  "prompt": "dry grain pouring from a wooden scoop into a stone bowl, short soft rattle",
+  "seconds": 1.5
+ },
+ "whoosh": {
+  "prompt": "fast cartoon air whoosh",
+  "seconds": 0.8
+ },
+ "clap": {
+  "prompt": "many hands applauding in a stone plaza, short burst",
+  "seconds": 2
+ },
+ "thud": {
+  "prompt": "heavy stone slab landing on soft earth, dull thud with a small puff of dust",
+  "seconds": 1
+ },
+ "rumble": {
+  "prompt": "huge volcano eruption, deep rumble then a big explosion with falling rocks and ash",
+  "seconds": 3
+ }
+}
