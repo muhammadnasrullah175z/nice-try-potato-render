@@ -1,0 +1,30 @@
+{
+ "ambience": {
+  "prompt": "sunny ancient sports ground in the open air, distant crowd murmur, cicadas and a light warm wind, no music, no clear voices",
+  "seconds": 10
+ },
+ "coins": {
+  "prompt": "a small leather purse of silver coins being passed hand to hand, bright metallic clinking, two seconds",
+  "seconds": 1.5
+ },
+ "laughter": {
+  "prompt": "a crowd of men laughing and jeering in an open-air stadium, short burst",
+  "seconds": 1.5
+ },
+ "hammer": {
+  "prompt": "a blacksmith hammer striking hot bronze on an anvil, two ringing hits",
+  "seconds": 1.2
+ },
+ "thud": {
+  "prompt": "a small wooden tablet tapped firmly with a wooden rod, single dry hit",
+  "seconds": 0.6
+ },
+ "slam": {
+  "prompt": "six heavy bronze statues slamming into a stone road one after another, deep thuds, rumbling ground, dust",
+  "seconds": 3
+ },
+ "thunder": {
+  "prompt": "a sharp crack of lightning followed by deep rolling thunder over an open valley",
+  "seconds": 2.5
+ }
+}

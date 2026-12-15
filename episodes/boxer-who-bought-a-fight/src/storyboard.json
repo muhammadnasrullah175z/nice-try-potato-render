@@ -1,0 +1,908 @@
+{
+ "topic": "olympic boxing bribery",
+ "aliases": [
+  "zanes of olympia",
+  "eupolus bribe",
+  "statues of zeus at olympia"
+ ],
+ "shots": [
+  {
+   "cue": "A boxer slips",
+   "set": "palaestra",
+   "cam": {
+    "size": "medium",
+    "move": "drift"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.6,
+      0,
+      0
+     ],
+     "outfit": "eupolus",
+     "act": "work",
+     "face": "smug",
+     "turn": 0.5
+    },
+    {
+     "at": [
+      0.6,
+      0,
+      0
+     ],
+     "outfit": "agenor",
+     "act": "idle",
+     "face": "smug",
+     "turn": -0.5
+    }
+   ],
+   "hi": "slips"
+  },
+  {
+   "cue": "silver coins",
+   "set": "palaestra",
+   "cam": {
+    "size": "macro",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0.0,
+      0,
+      0
+     ],
+     "outfit": "eupolus",
+     "act": "work",
+     "face": "smug",
+     "turn": 0
+    }
+   ],
+   "hi": "silver",
+   "sfx": "coins"
+  },
+  {
+   "cue": "to his opponents",
+   "set": "grove",
+   "cam": {
+    "size": "close",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "outfit": "agenor",
+     "act": "idle",
+     "face": "smug",
+     "turn": 0.25
+    }
+   ],
+   "hi": "opponents"
+  },
+  {
+   "cue": "before the fight",
+   "set": "stadium",
+   "cam": {
+    "size": "wide",
+    "move": "crane"
+   },
+   "cast": [
+    {
+     "at": [
+      -1.5,
+      0,
+      0.2
+     ],
+     "outfit": "eupolus",
+     "act": "idle",
+     "face": "smug"
+    },
+    {
+     "at": [
+      -0.5,
+      0,
+      -0.3
+     ],
+     "outfit": "agenor",
+     "act": "idle",
+     "face": "neutral"
+    },
+    {
+     "at": [
+      0.5,
+      0,
+      0.2
+     ],
+     "outfit": "prytanis",
+     "act": "idle",
+     "face": "smug"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      -0.3
+     ],
+     "outfit": "phormion",
+     "act": "idle",
+     "face": "smug"
+    }
+   ],
+   "hi": "388"
+  },
+  {
+   "cue": "Eupolus of Thessaly",
+   "set": "hall",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "outfit": "eupolus",
+     "act": "idle",
+     "face": "smug",
+     "turn": 0.3
+    }
+   ],
+   "hi": "Eupolus"
+  },
+  {
+   "cue": "wants an Olympic crown",
+   "set": "grove",
+   "cam": {
+    "size": "macro",
+    "move": "pull",
+    "x": 3.2
+   },
+   "cast": [],
+   "hi": "crown"
+  },
+  {
+   "cue": "One crown makes a hero",
+   "set": "stadium",
+   "cam": {
+    "size": "low",
+    "move": "whip"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "outfit": "phormion",
+     "act": "panic",
+     "face": "happy"
+    }
+   ],
+   "hi": "hero"
+  },
+  {
+   "cue": "He wants the glory",
+   "set": "palaestra",
+   "cam": {
+    "size": "medium",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "outfit": "eupolus",
+     "act": "idle",
+     "face": "smug"
+    }
+   ],
+   "hi": "glory"
+  },
+  {
+   "cue": "Cheat at the sacred",
+   "set": "temple",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.55,
+      0,
+      0
+     ],
+     "outfit": "agenor",
+     "act": "laugh",
+     "face": "happy",
+     "turn": 0.2
+    },
+    {
+     "at": [
+      0.55,
+      0,
+      0
+     ],
+     "outfit": "prytanis",
+     "act": "laugh",
+     "face": "happy",
+     "turn": -0.2
+    }
+   ],
+   "hi": "sacred"
+  },
+  {
+   "cue": "In front of Zeus",
+   "set": "temple",
+   "cam": {
+    "size": "wide",
+    "move": "crane"
+   },
+   "cast": [
+    {
+     "at": [
+      -1.2,
+      0,
+      0.4
+     ],
+     "outfit": "agenor",
+     "act": "idle",
+     "face": "shocked"
+    },
+    {
+     "at": [
+      0,
+      0,
+      1.0
+     ],
+     "outfit": "eupolus",
+     "act": "idle",
+     "face": "worried",
+     "fx": "sweat"
+    },
+    {
+     "at": [
+      1.2,
+      0,
+      0.4
+     ],
+     "outfit": "prytanis",
+     "act": "idle",
+     "face": "shocked"
+    }
+   ],
+   "hi": "Zeus"
+  },
+  {
+   "cue": "Everyone laughs",
+   "set": "stadium",
+   "cam": {
+    "size": "wide",
+    "move": "whip"
+   },
+   "cast": [
+    {
+     "at": [
+      -1.2,
+      0,
+      0
+     ],
+     "outfit": "phormion",
+     "act": "laugh",
+     "face": "happy"
+    },
+    {
+     "at": [
+      0,
+      0,
+      0.4
+     ],
+     "outfit": "agenor",
+     "act": "laugh",
+     "face": "happy"
+    },
+    {
+     "at": [
+      1.2,
+      0,
+      0
+     ],
+     "outfit": "prytanis",
+     "act": "laugh",
+     "face": "happy"
+    }
+   ],
+   "hi": "laughs",
+   "sfx": "laughter"
+  },
+  {
+   "cue": "But it gets weirder",
+   "set": "hall",
+   "cam": {
+    "size": "face",
+    "move": "pull"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "outfit": "inspector",
+     "face": "smug",
+     "who": "inspector"
+    }
+   ],
+   "hi": "weirder"
+  },
+  {
+   "cue": "First, Agenor of Arcadia",
+   "set": "grove",
+   "cam": {
+    "size": "medium",
+    "move": "track"
+   },
+   "cast": [
+    {
+     "at": [
+      -1.0,
+      0,
+      0
+     ],
+     "outfit": "eupolus",
+     "act": "work",
+     "face": "smug",
+     "turn": 0.5
+    },
+    {
+     "at": [
+      1.0,
+      0,
+      0
+     ],
+     "outfit": "agenor",
+     "act": "work",
+     "face": "smug",
+     "turn": -0.5
+    }
+   ],
+   "hi": "Agenor"
+  },
+  {
+   "cue": "Next, Prytanis of Cyzicus",
+   "set": "stadium",
+   "cam": {
+    "size": "medium",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "outfit": "prytanis",
+     "act": "idle",
+     "face": "smug",
+     "turn": -0.2
+    }
+   ],
+   "hi": "Prytanis"
+  },
+  {
+   "cue": "nods and takes his share",
+   "set": "hall",
+   "cam": {
+    "size": "macro",
+    "move": "push",
+    "x": -2.4
+   },
+   "cast": [
+    {
+     "at": [
+      -2.6,
+      0,
+      -0.15
+     ],
+     "outfit": "prytanis",
+     "act": "work",
+     "face": "smug",
+     "turn": 0.3
+    }
+   ],
+   "hi": "share",
+   "sfx": "coins"
+  },
+  {
+   "cue": "Then comes the champion",
+   "set": "palaestra",
+   "cam": {
+    "size": "low",
+    "move": "track"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "outfit": "phormion",
+     "act": "walk",
+     "face": "smug"
+    }
+   ],
+   "hi": "champion"
+  },
+  {
+   "cue": "Phormion of Halicarnassus",
+   "set": "grove",
+   "cam": {
+    "size": "close",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "outfit": "phormion",
+     "act": "idle",
+     "face": "smug"
+    }
+   ],
+   "hi": "winner"
+  },
+  {
+   "cue": "He takes the purse",
+   "set": "hall",
+   "cam": {
+    "size": "low",
+    "move": "drift"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "outfit": "phormion",
+     "act": "work",
+     "face": "smug"
+    }
+   ],
+   "hi": "purse"
+  },
+  {
+   "cue": "Three rivals now agree",
+   "set": "cellar",
+   "cam": {
+    "size": "wide",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      -1.5,
+      0,
+      0.2
+     ],
+     "outfit": "agenor",
+     "act": "idle",
+     "face": "neutral",
+     "turn": 0.3
+    },
+    {
+     "at": [
+      -0.5,
+      0,
+      -0.2
+     ],
+     "outfit": "prytanis",
+     "act": "idle",
+     "face": "neutral",
+     "turn": 0.1
+    },
+    {
+     "at": [
+      0.5,
+      0,
+      0.2
+     ],
+     "outfit": "phormion",
+     "act": "idle",
+     "face": "smug",
+     "turn": -0.1
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      -0.3
+     ],
+     "outfit": "eupolus",
+     "act": "idle",
+     "face": "smug",
+     "turn": -0.3
+    }
+   ],
+   "hi": "lose"
+  },
+  {
+   "cue": "The crown is nearly",
+   "set": "grove",
+   "cam": {
+    "size": "close",
+    "move": "pull",
+    "x": 2.9
+   },
+   "cast": [
+    {
+     "at": [
+      2.5,
+      0,
+      0.2
+     ],
+     "outfit": "eupolus",
+     "act": "idle",
+     "face": "smug",
+     "turn": 0.9
+    }
+   ],
+   "hi": "nearly"
+  },
+  {
+   "cue": "But the Elean judges",
+   "set": "hall",
+   "cam": {
+    "size": "wide",
+    "move": "whip"
+   },
+   "cast": [
+    {
+     "at": [
+      0.4,
+      0,
+      0.8
+     ],
+     "outfit": "inspector",
+     "act": "point",
+     "face": "smug",
+     "who": "inspector"
+    },
+    {
+     "at": [
+      -1.2,
+      0,
+      -0.3
+     ],
+     "outfit": "eupolus",
+     "act": "idle",
+     "face": "worried",
+     "fx": "sweat"
+    }
+   ],
+   "hi": "judges"
+  },
+  {
+   "cue": "They fine all four",
+   "set": "hall",
+   "cam": {
+    "size": "macro",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0.2,
+      0,
+      0
+     ],
+     "outfit": "inspector",
+     "act": "work",
+     "face": "smug",
+     "who": "inspector"
+    }
+   ],
+   "hi": "fine",
+   "sfx": "thud"
+  },
+  {
+   "cue": "You see, the Eleans",
+   "set": "temple",
+   "cam": {
+    "size": "close",
+    "move": "pull"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "outfit": "inspector",
+     "face": "smug",
+     "turn": 0.3,
+     "who": "inspector"
+    }
+   ],
+   "hi": "clever"
+  },
+  {
+   "cue": "They never just take",
+   "set": "hall",
+   "cam": {
+    "size": "macro",
+    "move": "drift",
+    "x": -2.4
+   },
+   "cast": [],
+   "hi": "money",
+   "sfx": "coins"
+  },
+  {
+   "cue": "They turn it into",
+   "set": "cellar",
+   "cam": {
+    "size": "medium",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "outfit": "cleon",
+     "act": "work",
+     "face": "smug"
+    }
+   ],
+   "hi": "warning",
+   "sfx": "hammer"
+  },
+  {
+   "cue": "Like paying for your",
+   "set": "palaestra",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.6,
+      0,
+      0
+     ],
+     "outfit": "eupolus",
+     "act": "work",
+     "face": "worried",
+     "turn": 0.4,
+     "fx": "sweat"
+    },
+    {
+     "at": [
+      0.7,
+      0,
+      0
+     ],
+     "outfit": "inspector",
+     "face": "smug",
+     "turn": -0.4,
+     "who": "inspector"
+    }
+   ],
+   "hi": "paying"
+  },
+  {
+   "cue": "own wanted poster",
+   "set": "hall",
+   "cam": {
+    "size": "macro",
+    "move": "pull",
+    "x": 2.6
+   },
+   "cast": [],
+   "hi": "wanted"
+  },
+  {
+   "cue": "Nice try, potato",
+   "set": "hall",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.5,
+      0,
+      0
+     ],
+     "outfit": "inspector",
+     "act": "point",
+     "face": "smug",
+     "turn": 0.35,
+     "who": "inspector"
+    },
+    {
+     "at": [
+      0.55,
+      0,
+      0.1
+     ],
+     "outfit": "eupolus",
+     "act": "idle",
+     "face": "shocked",
+     "turn": -0.35,
+     "fx": "sweat"
+    }
+   ],
+   "hi": "potato",
+   "sfx": "stamp"
+  },
+  {
+   "cue": "Six bronze statues",
+   "set": "cellar",
+   "cam": {
+    "size": "medium",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "outfit": "cleon",
+     "act": "laugh",
+     "face": "happy"
+    }
+   ],
+   "hi": "bronze",
+   "sfx": "hammer"
+  },
+  {
+   "cue": "rise beside the road",
+   "set": "zanesrise",
+   "cam": {
+    "size": "wide",
+    "move": "crane"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      3.2
+     ],
+     "outfit": "inspector",
+     "face": "smug",
+     "turn": 3.14,
+     "who": "inspector"
+    }
+   ],
+   "hi": "rise",
+   "sfx": "slam"
+  },
+  {
+   "cue": "Every athlete must walk",
+   "set": "zanes",
+   "cam": {
+    "size": "wide",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      -1.2,
+      0,
+      1.2
+     ],
+     "outfit": "eupolus",
+     "act": "panic",
+     "face": "shocked",
+     "fx": "sweat"
+    },
+    {
+     "at": [
+      -0.4,
+      0,
+      2.0
+     ],
+     "outfit": "agenor",
+     "act": "panic",
+     "face": "worried"
+    },
+    {
+     "at": [
+      0.4,
+      0,
+      1.2
+     ],
+     "outfit": "prytanis",
+     "act": "panic",
+     "face": "shocked",
+     "fx": "sweat"
+    },
+    {
+     "at": [
+      1.2,
+      0,
+      2.0
+     ],
+     "outfit": "phormion",
+     "act": "walk",
+     "face": "worried"
+    }
+   ],
+   "hi": "athlete",
+   "sfx": "thunder",
+   "payoff": true
+  },
+  {
+   "cue": "Winning takes speed",
+   "set": "stadium",
+   "cam": {
+    "size": "wide",
+    "move": "crane"
+   },
+   "cast": [
+    {
+     "at": [
+      -1.2,
+      0,
+      0
+     ],
+     "outfit": "phormion",
+     "act": "panic",
+     "face": "happy"
+    },
+    {
+     "at": [
+      0.2,
+      0,
+      1.0
+     ],
+     "outfit": "inspector",
+     "face": "smug",
+     "who": "inspector"
+    },
+    {
+     "at": [
+      1.4,
+      0,
+      0
+     ],
+     "outfit": "eupolus",
+     "act": "panic",
+     "face": "angry",
+     "tint": "#8a46c9",
+     "fx": "steam"
+    }
+   ],
+   "hi": "silver"
+  }
+ ]
+}
