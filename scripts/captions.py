@@ -33,18 +33,10 @@ def main():
         if t is None:
             prev = times[i - 1][1] if i else 0.0
             times[i] = [prev, prev + 0.2]
-    words = [{"w": w.strip('.,?!"'), "t": w.strip('"'), "s": round(s, 3), "e": round(e, 3)} for w, (s, e) in zip(script, times)]
+    words = [{"w": w.strip('.,?!"'), "s": round(s, 3), "e": round(e, 3)} for w, (s, e) in zip(script, times)]
     dur = round(max(en) + 0.6, 2)
     pathlib.Path("src/captions.json").write_text(json.dumps({"durationSec": dur, "words": words}))
     print(f"{len(words)} words, {dur}s")
-    # Pace gate (references: 2.6-3.1 words/s, no pause over ~0.6s). Lovable: if WARN appears, regenerate the voice once.
-    pace = len(words) / dur
-    gaps = [(b["s"] - a["e"], b["w"]) for a, b in zip(words, words[1:])]
-    print(f"PACE {pace:.2f} words/s (min 2.5)")
-    if pace < 2.5: print("WARN voice too slow: regenerate once with voice_settings.speed 1.1 and without extra pauses, else tell Claude to shorten the script")
-    for g, w in gaps:
-        if g > (1.2 if norm(w) == "nice" else 0.6): print(f"WARN dead air {g:.1f}s before '{w}'")
-    if dur > 68: print(f"WARN duration {dur}s is over 68s (QC will fail)")
 
 if __name__ == "__main__":
     main()

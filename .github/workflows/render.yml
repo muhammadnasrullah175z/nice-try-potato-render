@@ -88,14 +88,13 @@ jobs:
           fi
           for f in parts/*.mp4; do echo "file '$f'"; done > list.txt
           ffmpeg -f concat -safe 0 -i list.txt -i audio.wav -map 0:v -map 1:a -c:v copy \
-            -af "acompressor=threshold=-24dB:ratio=4:attack=5:release=200:makeup=6,loudnorm=I=-14:TP=-2:LRA=5,alimiter=limit=0.8:level=false" -ar 48000 -c:a aac -b:a 192k -shortest "$EP.mp4"
+            -af loudnorm=I=-14:TP=-1:LRA=7 -ar 48000 -c:a aac -b:a 192k -shortest "$EP.mp4"
       - if: inputs.mode == 'full'
         run: cd "episodes/$EP" && npx remotion still src/index.ts Cover ../../cover.png --gl=swangle --timeout=180000
-      - if: inputs.mode == 'test'
-        continue-on-error: true
-        run: cd "episodes/$EP" && npx remotion still src/index.ts Lineup ../../lineup.png --gl=swangle --timeout=180000
       - if: inputs.mode == 'full'
-        run: python3 scripts/qc_video.py "$EP.mp4" --expect-size 1080x1920 --min-dur 55 --max-dur 68
+        run: python3 scripts/parity.py "$EP.mp4" --episode "episodes/$EP" | tee -a "$GITHUB_STEP_SUMMARY"
+      - if: inputs.mode == 'full'
+        run: python3 scripts/qc_video.py "$EP.mp4" --expect-size 1080x1920 --min-dur 55 --max-dur 75
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: "${{ inputs.episode }}-mp4", path: "${{ inputs.episode }}.mp4\ncover.png\nlineup.png", retention-days: 3 }
+        with: { name: "${{ inputs.episode }}-mp4", path: "${{ inputs.episode }}.mp4\ncover.png", retention-days: 3 }

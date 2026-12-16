@@ -1,0 +1,2313 @@
+{
+ "topic": "Fred Lorz 1904 Olympic marathon car",
+ "aliases": [
+  "Fred Lorz",
+  "1904 marathon",
+  "Frederick Lorz"
+ ],
+ "lang": "id",
+ "costumes": {
+  "fred": {
+   "role": "Fred Lorz, pelari maraton yang curang",
+   "basis": "Olimpiade 1904: pelari bernomor dada 31; kaus lari terang dan celana pendek gelap (tafsiran desain)",
+   "coat": "#ece7da",
+   "hat": "none",
+   "parts": [
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#4a2e1c",
+     "at": [
+      0,
+      0.18,
+      -0.12
+     ],
+     "size": [
+      0.36
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#4a2e1c",
+     "at": [
+      0.04,
+      0.38,
+      0.1
+     ],
+     "size": [
+      0.14
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "cylinder",
+     "color": "#27324f",
+     "at": [
+      0,
+      -0.17,
+      0
+     ],
+     "size": [
+      0.238,
+      0.15
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#17131a",
+     "at": [
+      0,
+      0.05,
+      0.218
+     ],
+     "size": [
+      0.3,
+      0.23,
+      0.02
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#fffdf5",
+     "at": [
+      0,
+      0.05,
+      0.228
+     ],
+     "size": [
+      0.26,
+      0.19,
+      0.025
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#17131a",
+     "at": [
+      -0.05,
+      0.11,
+      0.245
+     ],
+     "size": [
+      0.06,
+      0.018,
+      0.012
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#17131a",
+     "at": [
+      -0.05,
+      0.05,
+      0.245
+     ],
+     "size": [
+      0.06,
+      0.018,
+      0.012
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#17131a",
+     "at": [
+      -0.05,
+      -0.01,
+      0.245
+     ],
+     "size": [
+      0.06,
+      0.018,
+      0.012
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#17131a",
+     "at": [
+      -0.022,
+      0.05,
+      0.245
+     ],
+     "size": [
+      0.018,
+      0.135,
+      0.012
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#17131a",
+     "at": [
+      0.055,
+      0.05,
+      0.245
+     ],
+     "size": [
+      0.022,
+      0.135,
+      0.012
+     ]
+    }
+   ]
+  },
+  "fred_juara": {
+   "role": "Fred Lorz setelah diberi karangan daun",
+   "basis": "Sumber: Alice Roosevelt memasang karangan daun di kepalanya di stadion; baju lomba tetap sama",
+   "coat": "#ece7da",
+   "hat": "none",
+   "parts": [
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#4a2e1c",
+     "at": [
+      0,
+      0.18,
+      -0.12
+     ],
+     "size": [
+      0.36
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#4a2e1c",
+     "at": [
+      0.04,
+      0.38,
+      0.1
+     ],
+     "size": [
+      0.14
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "torus",
+     "color": "#4f8a34",
+     "at": [
+      0,
+      0.34,
+      0
+     ],
+     "size": [
+      0.31,
+      0.05
+     ],
+     "rot": [
+      1.5708,
+      0,
+      0
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#3f7428",
+     "at": [
+      0.33,
+      0.36,
+      0.0
+     ],
+     "size": [
+      0.065
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#6fae45",
+     "at": [
+      0.267,
+      0.36,
+      0.194
+     ],
+     "size": [
+      0.065
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#3f7428",
+     "at": [
+      0.102,
+      0.36,
+      0.314
+     ],
+     "size": [
+      0.065
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#6fae45",
+     "at": [
+      -0.102,
+      0.36,
+      0.314
+     ],
+     "size": [
+      0.065
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#3f7428",
+     "at": [
+      -0.267,
+      0.36,
+      0.194
+     ],
+     "size": [
+      0.065
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#6fae45",
+     "at": [
+      -0.33,
+      0.36,
+      0.0
+     ],
+     "size": [
+      0.065
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#3f7428",
+     "at": [
+      -0.267,
+      0.36,
+      -0.194
+     ],
+     "size": [
+      0.065
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#6fae45",
+     "at": [
+      -0.102,
+      0.36,
+      -0.314
+     ],
+     "size": [
+      0.065
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#3f7428",
+     "at": [
+      0.102,
+      0.36,
+      -0.314
+     ],
+     "size": [
+      0.065
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#6fae45",
+     "at": [
+      0.267,
+      0.36,
+      -0.194
+     ],
+     "size": [
+      0.065
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "cylinder",
+     "color": "#27324f",
+     "at": [
+      0,
+      -0.17,
+      0
+     ],
+     "size": [
+      0.238,
+      0.15
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#17131a",
+     "at": [
+      0,
+      0.05,
+      0.218
+     ],
+     "size": [
+      0.3,
+      0.23,
+      0.02
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#fffdf5",
+     "at": [
+      0,
+      0.05,
+      0.228
+     ],
+     "size": [
+      0.26,
+      0.19,
+      0.025
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#17131a",
+     "at": [
+      -0.05,
+      0.11,
+      0.245
+     ],
+     "size": [
+      0.06,
+      0.018,
+      0.012
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#17131a",
+     "at": [
+      -0.05,
+      0.05,
+      0.245
+     ],
+     "size": [
+      0.06,
+      0.018,
+      0.012
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#17131a",
+     "at": [
+      -0.05,
+      -0.01,
+      0.245
+     ],
+     "size": [
+      0.06,
+      0.018,
+      0.012
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#17131a",
+     "at": [
+      -0.022,
+      0.05,
+      0.245
+     ],
+     "size": [
+      0.018,
+      0.135,
+      0.012
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#17131a",
+     "at": [
+      0.055,
+      0.05,
+      0.245
+     ],
+     "size": [
+      0.022,
+      0.135,
+      0.012
+     ]
+    }
+   ]
+  },
+  "fred_tukang": {
+   "role": "Fred Lorz di pekerjaan sehari-harinya",
+   "basis": "Sumber: Lorz tukang batu di New York; kemeja kerja abu, celemek kulit, topi pet, sendok semen",
+   "coat": "#8d8f94",
+   "hat": "cap",
+   "hatColor": "#4a3c30",
+   "parts": [
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#7a4f2c",
+     "at": [
+      0,
+      -0.1,
+      0.2
+     ],
+     "size": [
+      0.3,
+      0.4,
+      0.05
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#5a3a20",
+     "at": [
+      0,
+      0.16,
+      0.2
+     ],
+     "size": [
+      0.05,
+      0.2,
+      0.05
+     ]
+    },
+    {
+     "on": "handR",
+     "shape": "box",
+     "color": "#c3cbd3",
+     "at": [
+      0.02,
+      0.2,
+      0.04
+     ],
+     "size": [
+      0.19,
+      0.24,
+      0.025
+     ]
+    },
+    {
+     "on": "handR",
+     "shape": "cylinder",
+     "color": "#6b4423",
+     "at": [
+      0,
+      0.03,
+      0
+     ],
+     "size": [
+      0.028,
+      0.14
+     ]
+    }
+   ]
+  },
+  "sopir": {
+   "role": "manajer Fred yang menyetir mobil",
+   "basis": "Pengendara mobil awal 1900-an: mantel debu (duster) longgar, topi cap, kacamata pelindung, sarung tangan",
+   "coat": "#b7965f",
+   "hat": "cap",
+   "hatColor": "#5a3f22",
+   "parts": [
+    {
+     "on": "head",
+     "shape": "torus",
+     "color": "#c9862f",
+     "at": [
+      -0.13,
+      0.26,
+      0.37
+     ],
+     "size": [
+      0.09,
+      0.025
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "torus",
+     "color": "#c9862f",
+     "at": [
+      0.13,
+      0.26,
+      0.37
+     ],
+     "size": [
+      0.09,
+      0.025
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "torus",
+     "color": "#6b4a26",
+     "at": [
+      0,
+      -0.08,
+      0
+     ],
+     "size": [
+      0.235,
+      0.028
+     ],
+     "rot": [
+      1.5708,
+      0,
+      0
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#8a6c3e",
+     "at": [
+      -0.08,
+      0.2,
+      0.19
+     ],
+     "size": [
+      0.07,
+      0.22,
+      0.05
+     ],
+     "rot": [
+      0,
+      0,
+      0.5
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#8a6c3e",
+     "at": [
+      0.08,
+      0.2,
+      0.19
+     ],
+     "size": [
+      0.07,
+      0.22,
+      0.05
+     ],
+     "rot": [
+      0,
+      0,
+      -0.5
+     ]
+    },
+    {
+     "on": "handL",
+     "shape": "sphere",
+     "color": "#6b4423",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.1
+     ]
+    },
+    {
+     "on": "handR",
+     "shape": "sphere",
+     "color": "#6b4423",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "size": [
+      0.1
+     ]
+    }
+   ]
+  },
+  "pendamping": {
+   "role": "pendamping pelari lain yang memergoki Fred",
+   "basis": "Amerika 1904, musim panas: rompi di atas kemeja, topi jerami datar; membawa botol dan handuk untuk pelarinya",
+   "coat": "#3d5a80",
+   "hat": "none",
+   "parts": [
+    {
+     "on": "head",
+     "shape": "cylinder",
+     "color": "#e2c47a",
+     "at": [
+      0,
+      0.35,
+      0
+     ],
+     "size": [
+      0.4,
+      0.045
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "cylinder",
+     "color": "#e2c47a",
+     "at": [
+      0,
+      0.45,
+      0
+     ],
+     "size": [
+      0.27,
+      0.17
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "cylinder",
+     "color": "#8c2b2b",
+     "at": [
+      0,
+      0.405,
+      0
+     ],
+     "size": [
+      0.278,
+      0.055
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#f4efe6",
+     "at": [
+      0.16,
+      0.22,
+      0.1
+     ],
+     "size": [
+      0.14,
+      0.34,
+      0.2
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#26384f",
+     "at": [
+      0,
+      -0.02,
+      0.215
+     ],
+     "size": [
+      0.03,
+      0.34,
+      0.03
+     ]
+    },
+    {
+     "on": "handL",
+     "shape": "cylinder",
+     "color": "#6fb3d9",
+     "at": [
+      0,
+      0.1,
+      0
+     ],
+     "size": [
+      0.075,
+      0.24
+     ]
+    },
+    {
+     "on": "handL",
+     "shape": "cylinder",
+     "color": "#c9a15a",
+     "at": [
+      0,
+      0.24,
+      0
+     ],
+     "size": [
+      0.03,
+      0.05
+     ]
+    }
+   ]
+  },
+  "pelari": {
+   "role": "pelari lain yang menelan debu",
+   "basis": "Maraton 1904: banyak peserta bukan pelari terlatih dan berpakaian seadanya; saputangan menutup kepala melawan panas",
+   "coat": "#c0392b",
+   "hat": "none",
+   "parts": [
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#f2c230",
+     "at": [
+      0,
+      0.17,
+      -0.07
+     ],
+     "size": [
+      0.4
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#f2c230",
+     "at": [
+      -0.3,
+      0.3,
+      -0.25
+     ],
+     "size": [
+      0.11
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "box",
+     "color": "#f2c230",
+     "at": [
+      -0.42,
+      0.22,
+      -0.3
+     ],
+     "size": [
+      0.1,
+      0.2,
+      0.06
+     ],
+     "rot": [
+      0,
+      0,
+      -0.7
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "torus",
+     "color": "#f4efe6",
+     "at": [
+      0,
+      0.3,
+      0.01
+     ],
+     "size": [
+      0.19,
+      0.04
+     ],
+     "rot": [
+      1.5708,
+      0,
+      0
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "cylinder",
+     "color": "#2b2620",
+     "at": [
+      0,
+      -0.17,
+      0
+     ],
+     "size": [
+      0.238,
+      0.16
+     ]
+    }
+   ]
+  },
+  "alice": {
+   "role": "Alice Roosevelt, putri presiden",
+   "basis": "Mode wanita 1900-an: gaun panjang dan topi lebar berhias bunga; warna biru Alice blue, kesukaannya",
+   "coat": "#8aa6c8",
+   "hat": "none",
+   "parts": [
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#7a4a26",
+     "at": [
+      0,
+      0.14,
+      -0.14
+     ],
+     "size": [
+      0.39
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "cylinder",
+     "color": "#f3efe4",
+     "at": [
+      0,
+      0.36,
+      -0.04
+     ],
+     "size": [
+      0.56,
+      0.035
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#f3efe4",
+     "at": [
+      0,
+      0.4,
+      -0.06
+     ],
+     "size": [
+      0.25
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#d9687a",
+     "at": [
+      0.24,
+      0.45,
+      0.1
+     ],
+     "size": [
+      0.1
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#e8a0ab",
+     "at": [
+      0.34,
+      0.43,
+      -0.02
+     ],
+     "size": [
+      0.08
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "cylinder",
+     "color": "#8aa6c8",
+     "at": [
+      -0.28,
+      0.6,
+      -0.1
+     ],
+     "size": [
+      0.035,
+      0.36
+     ],
+     "rot": [
+      0,
+      0,
+      0.7
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "cone",
+     "color": "#8aa6c8",
+     "at": [
+      0,
+      -0.43,
+      0
+     ],
+     "size": [
+      0.45,
+      0.68
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "torus",
+     "color": "#f3efe4",
+     "at": [
+      0,
+      -0.1,
+      0
+     ],
+     "size": [
+      0.235,
+      0.03
+     ],
+     "rot": [
+      1.5708,
+      0,
+      0
+     ]
+    },
+    {
+     "on": "handR",
+     "shape": "torus",
+     "color": "#4f8a34",
+     "at": [
+      0,
+      0,
+      0.02
+     ],
+     "size": [
+      0.2,
+      0.05
+     ],
+     "rot": [
+      1.2,
+      0,
+      0
+     ]
+    },
+    {
+     "on": "handR",
+     "shape": "sphere",
+     "color": "#6fae45",
+     "at": [
+      0.2,
+      0,
+      0.02
+     ],
+     "size": [
+      0.065
+     ]
+    },
+    {
+     "on": "handR",
+     "shape": "sphere",
+     "color": "#6fae45",
+     "at": [
+      -0.2,
+      0,
+      0.02
+     ],
+     "size": [
+      0.065
+     ]
+    }
+   ]
+  },
+  "saksi": {
+   "role": "penonton yang melihat Fred naik mobil",
+   "basis": "Pria Amerika 1904: setelan jas cokelat dan topi bowler, membawa koran gulung",
+   "coat": "#6e4b3a",
+   "hat": "none",
+   "parts": [
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#23201f",
+     "at": [
+      0,
+      0.33,
+      0
+     ],
+     "size": [
+      0.29
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "cylinder",
+     "color": "#23201f",
+     "at": [
+      0,
+      0.34,
+      0
+     ],
+     "size": [
+      0.4,
+      0.035
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#f4efe6",
+     "at": [
+      0,
+      0.16,
+      0.21
+     ],
+     "size": [
+      0.1,
+      0.24,
+      0.03
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#8c2b2b",
+     "at": [
+      0,
+      0.12,
+      0.232
+     ],
+     "size": [
+      0.045,
+      0.2,
+      0.012
+     ]
+    },
+    {
+     "on": "handL",
+     "shape": "cylinder",
+     "color": "#efe9da",
+     "at": [
+      0,
+      0.06,
+      0
+     ],
+     "size": [
+      0.055,
+      0.4
+     ],
+     "rot": [
+      0,
+      0,
+      0.6
+     ]
+    }
+   ]
+  },
+  "murid": {
+   "role": "murid bolos (analogi)",
+   "basis": "Adegan analogi bergaya sekolah Amerika awal 1900-an: kemeja, bretel, topi pet datar, tas buku",
+   "coat": "#e67e3c",
+   "hat": "none",
+   "parts": [
+    {
+     "on": "head",
+     "shape": "cylinder",
+     "color": "#3f4a5c",
+     "at": [
+      0,
+      0.37,
+      0
+     ],
+     "size": [
+      0.36,
+      0.1
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "box",
+     "color": "#3f4a5c",
+     "at": [
+      0,
+      0.34,
+      0.34
+     ],
+     "size": [
+      0.34,
+      0.035,
+      0.18
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#4a2e1c",
+     "at": [
+      -0.11,
+      0.08,
+      0.22
+     ],
+     "size": [
+      0.035,
+      0.42,
+      0.025
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#4a2e1c",
+     "at": [
+      0.11,
+      0.08,
+      0.22
+     ],
+     "size": [
+      0.035,
+      0.42,
+      0.025
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "box",
+     "color": "#8c5a2b",
+     "at": [
+      0.3,
+      -0.14,
+      0.05
+     ],
+     "size": [
+      0.17,
+      0.2,
+      0.14
+     ]
+    }
+   ]
+  },
+  "guru": {
+   "role": "guru yang disapa (analogi)",
+   "basis": "Adegan analogi bergaya sekolah Amerika awal 1900-an: guru berbaju tertutup, sanggul, kacamata, membawa buku",
+   "coat": "#4b3f72",
+   "hat": "none",
+   "parts": [
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#6d6660",
+     "at": [
+      0,
+      0.16,
+      -0.13
+     ],
+     "size": [
+      0.38
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "sphere",
+     "color": "#6d6660",
+     "at": [
+      0,
+      0.5,
+      -0.12
+     ],
+     "size": [
+      0.17
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "torus",
+     "color": "#d9a441",
+     "at": [
+      -0.14,
+      0.04,
+      0.43
+     ],
+     "size": [
+      0.09,
+      0.015
+     ]
+    },
+    {
+     "on": "head",
+     "shape": "torus",
+     "color": "#d9a441",
+     "at": [
+      0.14,
+      0.04,
+      0.43
+     ],
+     "size": [
+      0.09,
+      0.015
+     ]
+    },
+    {
+     "on": "torso",
+     "shape": "torus",
+     "color": "#f4efe6",
+     "at": [
+      0,
+      0.3,
+      0
+     ],
+     "size": [
+      0.17,
+      0.04
+     ],
+     "rot": [
+      1.5708,
+      0,
+      0
+     ]
+    },
+    {
+     "on": "handR",
+     "shape": "box",
+     "color": "#a8322d",
+     "at": [
+      0,
+      0.05,
+      0.05
+     ],
+     "size": [
+      0.26,
+      0.32,
+      0.08
+     ]
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "cue": "Pria ini sedang",
+   "set": "carRoad",
+   "cam": {
+    "size": "medium",
+    "move": "drift"
+   },
+   "cast": [
+    {
+     "who": "fred",
+     "at": [
+      -0.43,
+      0.25,
+      0
+     ],
+     "face": "smug",
+     "act": "wave",
+     "beats": [
+      {
+       "at": 0.55,
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "who": "sopir",
+     "at": [
+      0.45,
+      0.25,
+      -0.02
+     ],
+     "face": "neutral",
+     "act": "work",
+     "turn": 0.45,
+     "beats": [
+      {
+       "at": 0.45,
+       "face": "shocked"
+      },
+      {
+       "at": 0.8,
+       "face": "neutral"
+      }
+     ]
+    }
+   ],
+   "sfx": "horn"
+  },
+  {
+   "cue": "Namanya Fred Lorz",
+   "set": "brickyard",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "who": "fred_tukang",
+     "at": [
+      0.05,
+      0,
+      0.35
+     ],
+     "face": "neutral",
+     "act": "work",
+     "beats": [
+      {
+       "at": 0.45,
+       "face": "smug"
+      },
+      {
+       "at": 0.68,
+       "act": "point",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "join": "whip"
+  },
+  {
+   "cue": "Hadiahnya medali emas",
+   "set": "medal",
+   "cam": {
+    "size": "close",
+    "move": "orbit"
+   },
+   "cast": [],
+   "sfx": "shine"
+  },
+  {
+   "cue": "Siang itu panas",
+   "set": "road",
+   "cam": {
+    "size": "wide",
+    "move": "crane"
+   },
+   "cast": [
+    {
+     "who": "fred",
+     "at": [
+      -0.65,
+      0,
+      -0.6
+     ],
+     "face": "neutral",
+     "act": "run",
+     "beats": [
+      {
+       "at": 0.55,
+       "face": "angry"
+      },
+      {
+       "at": 1.0,
+       "to": [
+        -0.65,
+        0,
+        1.0
+       ]
+      }
+     ]
+    },
+    {
+     "who": "pelari",
+     "at": [
+      0.7,
+      0,
+      -1.6
+     ],
+     "face": "shocked",
+     "act": "run",
+     "beats": [
+      {
+       "at": 0.65,
+       "face": "angry"
+      },
+      {
+       "at": 1.0,
+       "to": [
+        0.7,
+        0,
+        0.4
+       ]
+      }
+     ]
+    }
+   ],
+   "join": "dissolve"
+  },
+  {
+   "cue": "Baru sepertiga jalan",
+   "set": "course",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [],
+   "join": "whip"
+  },
+  {
+   "cue": "kakinya kram",
+   "set": "cramp",
+   "cam": {
+    "size": "close",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "who": "fred",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "face": "shocked",
+     "act": "panic",
+     "beats": [
+      {
+       "at": 0.35,
+       "face": "angry",
+       "act": "idle",
+       "hands": {
+        "l": [
+         -0.22,
+         0.42,
+         0.32
+        ],
+        "r": [
+         0.22,
+         0.42,
+         0.32
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "sfx": "twang"
+  },
+  {
+   "cue": "Jadi dia naik",
+   "set": "carStop",
+   "cam": {
+    "size": "medium",
+    "move": "pull"
+   },
+   "cast": [
+    {
+     "who": "sopir",
+     "at": [
+      0.45,
+      0.25,
+      -0.02
+     ],
+     "face": "neutral",
+     "act": "work",
+     "turn": 0.45,
+     "beats": [
+      {
+       "at": 0.5,
+       "face": "happy",
+       "act": "point"
+      }
+     ]
+    },
+    {
+     "who": "fred",
+     "at": [
+      -1.15,
+      0,
+      0.9
+     ],
+     "face": "shocked",
+     "act": "walk",
+     "beats": [
+      {
+       "at": 0.45,
+       "to": [
+        -0.8,
+        0,
+        0.8
+       ],
+       "face": "neutral"
+      },
+      {
+       "at": 0.75,
+       "to": [
+        -0.55,
+        0.25,
+        0
+       ],
+       "face": "happy",
+       "act": "idle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "Pelari lain menelan",
+   "set": "dust",
+   "cam": {
+    "size": "medium",
+    "move": "drift"
+   },
+   "cast": [
+    {
+     "who": "pelari",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "face": "angry",
+     "act": "run",
+     "beats": [
+      {
+       "at": 0.45,
+       "face": "shocked",
+       "act": "panic"
+      }
+     ]
+    }
+   ],
+   "join": "whip",
+   "sfx": "dust"
+  },
+  {
+   "cue": "Fred malah melambai",
+   "set": "carRoad",
+   "cam": {
+    "size": "medium",
+    "move": "push",
+    "x": -0.45
+   },
+   "cast": [
+    {
+     "who": "fred",
+     "at": [
+      -0.45,
+      0.02,
+      0.05
+     ],
+     "face": "happy",
+     "act": "wave",
+     "beats": [
+      {
+       "at": 0.62,
+       "face": "smug"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "Belasan kilometer dia",
+   "set": "wheel",
+   "cam": {
+    "size": "close",
+    "move": "drift"
+   },
+   "cast": [],
+   "join": "dissolve",
+   "sfx": "engine"
+  },
+  {
+   "cue": "Lalu mobilnya mogok",
+   "set": "breakdown",
+   "cam": {
+    "size": "close",
+    "move": "push",
+    "x": 1.15
+   },
+   "cast": [],
+   "sfx": "breakdown"
+  },
+  {
+   "cue": "Fred turun dan",
+   "set": "breakdown",
+   "cam": {
+    "size": "medium",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "who": "sopir",
+     "at": [
+      0.45,
+      0.25,
+      -0.02
+     ],
+     "face": "shocked",
+     "act": "work",
+     "turn": 0.45,
+     "beats": [
+      {
+       "at": 0.2,
+       "act": "panic"
+      },
+      {
+       "at": 0.6,
+       "face": "angry"
+      }
+     ]
+    },
+    {
+     "who": "fred",
+     "at": [
+      -0.55,
+      0.25,
+      0
+     ],
+     "face": "neutral",
+     "act": "idle",
+     "beats": [
+      {
+       "at": 0.3,
+       "to": [
+        -0.8,
+        0,
+        0.8
+       ],
+       "act": "walk"
+      },
+      {
+       "at": 0.55,
+       "act": "run",
+       "face": "smug"
+      },
+      {
+       "at": 1.0,
+       "to": [
+        -0.15,
+        0,
+        1.6
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "Seorang pendamping pelari",
+   "set": "roadside",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "who": "pendamping",
+     "at": [
+      -0.55,
+      0,
+      0.35
+     ],
+     "face": "neutral",
+     "act": "idle",
+     "beats": [
+      {
+       "at": 0.3,
+       "face": "shocked",
+       "act": "point",
+       "turn": 0.35
+      },
+      {
+       "at": 0.75,
+       "face": "angry"
+      }
+     ]
+    },
+    {
+     "who": "fred",
+     "at": [
+      0.85,
+      0,
+      -1.6
+     ],
+     "face": "happy",
+     "act": "run",
+     "beats": [
+      {
+       "at": 0.7,
+       "to": [
+        0.55,
+        0,
+        0
+       ]
+      },
+      {
+       "at": 0.75,
+       "face": "shocked"
+      }
+     ]
+    }
+   ],
+   "join": "whip",
+   "sfx": "whoosh"
+  },
+  {
+   "cue": "Fred disuruh keluar",
+   "set": "roadside",
+   "cam": {
+    "size": "high",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "who": "pendamping",
+     "at": [
+      -0.85,
+      0,
+      0.1
+     ],
+     "face": "angry",
+     "act": "point",
+     "turn": 0.45,
+     "beats": [
+      {
+       "at": 0.55,
+       "act": "panic"
+      }
+     ]
+    },
+    {
+     "who": "fred",
+     "at": [
+      0.55,
+      0,
+      -0.5
+     ],
+     "face": "neutral",
+     "act": "run",
+     "beats": [
+      {
+       "at": 0.4,
+       "face": "smug"
+      },
+      {
+       "at": 0.62,
+       "face": "happy"
+      },
+      {
+       "at": 1.0,
+       "to": [
+        0.95,
+        0,
+        1.9
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "Dia masuk stadion",
+   "set": "stadium",
+   "cam": {
+    "size": "wide",
+    "move": "crane"
+   },
+   "cast": [
+    {
+     "who": "fred",
+     "at": [
+      0,
+      0,
+      -3.2
+     ],
+     "face": "happy",
+     "act": "run",
+     "beats": [
+      {
+       "at": 0.68,
+       "to": [
+        0,
+        0,
+        0.9
+       ]
+      },
+      {
+       "at": 0.72,
+       "act": "panic"
+      }
+     ]
+    }
+   ],
+   "join": "dissolve",
+   "sfx": "applause"
+  },
+  {
+   "cue": "Putri presiden memberinya",
+   "set": "podium",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "who": "alice",
+     "at": [
+      -0.62,
+      0,
+      0.2
+     ],
+     "face": "happy",
+     "act": "idle",
+     "turn": 0.2,
+     "beats": [
+      {
+       "at": 0.35,
+       "hands": {
+        "r": [
+         0.7,
+         1.82,
+         0.32
+        ]
+       }
+      },
+      {
+       "at": 0.75,
+       "face": "neutral"
+      }
+     ]
+    },
+    {
+     "who": "fred",
+     "at": [
+      0.45,
+      0,
+      0
+     ],
+     "face": "neutral",
+     "act": "idle",
+     "beats": [
+      {
+       "at": 0.4,
+       "face": "happy"
+      },
+      {
+       "at": 0.75,
+       "face": "smug"
+      }
+     ]
+    }
+   ],
+   "join": "dissolve"
+  },
+  {
+   "cue": "Medali emas tinggal",
+   "set": "ribbon",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [],
+   "sfx": "shine"
+  },
+  {
+   "cue": "Tapi para saksi",
+   "set": "podium",
+   "cam": {
+    "size": "medium",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "who": "saksi",
+     "at": [
+      -0.55,
+      0,
+      0.35
+     ],
+     "face": "neutral",
+     "act": "point",
+     "beats": [
+      {
+       "at": 0.5,
+       "face": "angry"
+      }
+     ]
+    },
+    {
+     "who": "pendamping",
+     "at": [
+      0.6,
+      0,
+      0.1
+     ],
+     "face": "neutral",
+     "act": "idle",
+     "beats": [
+      {
+       "at": 0.45,
+       "face": "angry",
+       "hands": {
+        "r": [
+         0.3,
+         1.5,
+         0.4
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "join": "whip",
+   "sfx": "thud"
+  },
+  {
+   "cue": "Orang ini tidak",
+   "set": "podium",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "who": "fred_juara",
+     "at": [
+      0,
+      0,
+      -0.55
+     ],
+     "face": "shocked",
+     "act": "idle",
+     "beats": [
+      {
+       "at": 0.35,
+       "face": "angry"
+      },
+      {
+       "at": 0.7,
+       "face": "shocked",
+       "act": "panic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "Begini curang sambil",
+   "set": "school",
+   "cam": {
+    "size": "medium",
+    "move": "drift"
+   },
+   "cast": [
+    {
+     "who": "murid",
+     "at": [
+      -0.9,
+      0,
+      0.6
+     ],
+     "face": "smug",
+     "act": "walk",
+     "beats": [
+      {
+       "at": 0.5,
+       "to": [
+        -0.52,
+        0,
+        0.35
+       ]
+      },
+      {
+       "at": 0.65,
+       "face": "happy",
+       "act": "wave"
+      }
+     ]
+    },
+    {
+     "who": "guru",
+     "at": [
+      0.52,
+      0,
+      0
+     ],
+     "face": "neutral",
+     "act": "idle",
+     "turn": -0.3,
+     "beats": [
+      {
+       "at": 0.65,
+       "face": "shocked"
+      }
+     ]
+    }
+   ],
+   "join": "dissolve"
+  },
+  {
+   "cue": "bolos sambil menyapa",
+   "set": "school",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "who": "murid",
+     "at": [
+      -0.52,
+      0,
+      0.35
+     ],
+     "face": "happy",
+     "act": "wave",
+     "beats": [
+      {
+       "at": 0.6,
+       "act": "laugh"
+      }
+     ]
+    },
+    {
+     "who": "guru",
+     "at": [
+      0.52,
+      0,
+      0
+     ],
+     "face": "shocked",
+     "act": "idle",
+     "turn": -0.3,
+     "beats": [
+      {
+       "at": 0.35,
+       "face": "angry",
+       "hands": {
+        "l": [
+         -0.8,
+         1.2,
+         0.35
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "Setiap lambaian menambah",
+   "set": "witness",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [],
+   "join": "dissolve",
+   "sfx": "whoosh"
+  },
+  {
+   "cue": "Nice try potato",
+   "set": "podium",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "who": "fred_juara",
+     "at": [
+      0.48,
+      0,
+      0
+     ],
+     "face": "shocked",
+     "act": "panic",
+     "beats": [
+      {
+       "at": 0.55,
+       "face": "angry"
+      }
+     ]
+    },
+    {
+     "who": "inspector",
+     "at": [
+      -0.5,
+      0,
+      0.5
+     ],
+     "face": "smug",
+     "act": "point",
+     "beats": [
+      {
+       "at": 0.6,
+       "act": "idle"
+      }
+     ]
+    }
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "cue": "Fred bilang itu",
+   "set": "podium",
+   "cam": {
+    "size": "close",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "who": "fred_juara",
+     "at": [
+      0,
+      0,
+      -0.55
+     ],
+     "face": "happy",
+     "act": "idle",
+     "beats": [
+      {
+       "at": 0.3,
+       "hands": {
+        "l": [
+         -0.55,
+         1.15,
+         0.3
+        ],
+        "r": [
+         0.55,
+         1.15,
+         0.3
+        ]
+       }
+      },
+      {
+       "at": 0.6,
+       "face": "smug"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "Dia sempat dilarang",
+   "set": "ban",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [],
+   "join": "whip",
+   "sfx": "thud"
+  },
+  {
+   "cue": "Tahun berikutnya dia",
+   "set": "boston",
+   "cam": {
+    "size": "wide",
+    "move": "crane"
+   },
+   "cast": [
+    {
+     "who": "fred",
+     "at": [
+      0,
+      0,
+      -2.2
+     ],
+     "face": "happy",
+     "act": "run",
+     "beats": [
+      {
+       "at": 0.82,
+       "to": [
+        0,
+        0,
+        1.2
+       ]
+      },
+      {
+       "at": 0.85,
+       "face": "smug",
+       "act": "panic"
+      }
+     ]
+    }
+   ],
+   "join": "dissolve",
+   "sfx": "applause"
+  },
+  {
+   "cue": "Mau menang tanpa",
+   "set": "road",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "who": "inspector",
+     "at": [
+      0,
+      0,
+      -0.65
+     ],
+     "face": "smug",
+     "act": "idle",
+     "beats": [
+      {
+       "at": 0.45,
+       "face": "neutral"
+      },
+      {
+       "at": 0.75,
+       "face": "smug",
+       "hands": {
+        "r": [
+         0.45,
+         1.25,
+         0.4
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "Jangan melambai dari",
+   "set": "carRoad",
+   "cam": {
+    "size": "medium",
+    "move": "drift"
+   },
+   "cast": [
+    {
+     "who": "fred",
+     "at": [
+      -0.43,
+      0.25,
+      0
+     ],
+     "face": "happy",
+     "act": "wave",
+     "beats": [
+      {
+       "at": 0.6,
+       "face": "smug"
+      }
+     ]
+    },
+    {
+     "who": "sopir",
+     "at": [
+      0.45,
+      0.25,
+      -0.02
+     ],
+     "face": "neutral",
+     "act": "work",
+     "turn": 0.45,
+     "beats": [
+      {
+       "at": 0.5,
+       "face": "shocked"
+      }
+     ]
+    }
+   ],
+   "sfx": "horn"
+  }
+ ]
+}

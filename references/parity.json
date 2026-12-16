@@ -1,0 +1,129 @@
+{
+ "note": "Angka satu sumber untuk parity.py; rentang dihitung dari 'references' lewat parity.py --tambah atau --hitung. 8 referensi (Des 2026) dengan 12 frame masing-masing di references/frames/. 'cuts' = hard cut saja (selisih frame > 28); referensi memakai dissolve dan gerak kamera menerus untuk sisanya.",
+ "references": {
+  "pink-prison": {
+   "duration": 65.2,
+   "lufs": -14.2,
+   "motion": 7.5,
+   "static_share": 0.21,
+   "cuts": 11,
+   "median_shot": 5.17,
+   "caption_y": 0.703,
+   "caption_h": 0.048
+  },
+  "roller-coaster": {
+   "duration": 63.2,
+   "lufs": -14.0,
+   "motion": 8.4,
+   "static_share": 0.1,
+   "cuts": 6,
+   "median_shot": 11.22,
+   "caption_y": 0.703,
+   "caption_h": 0.048
+  },
+  "cart-army": {
+   "duration": 66.8,
+   "lufs": -14.1,
+   "motion": 9.5,
+   "static_share": 0.05,
+   "cuts": 6,
+   "median_shot": 7.8,
+   "caption_y": 0.703,
+   "caption_h": 0.048
+  },
+  "railroad": {
+   "duration": 65.2,
+   "lufs": -14.1,
+   "motion": 10.9,
+   "static_share": 0.04,
+   "cuts": 16,
+   "median_shot": 3.25,
+   "caption_y": 0.703,
+   "caption_h": 0.048
+  },
+  "storm-oil": {
+   "duration": 64.6,
+   "lufs": -14.0,
+   "motion": 9.8,
+   "static_share": 0.06,
+   "cuts": 14,
+   "median_shot": 0.97,
+   "caption_y": 0.703,
+   "caption_h": 0.048
+  },
+  "instinct-crash": {
+   "duration": 59.5,
+   "lufs": -14.0,
+   "motion": 8.1,
+   "static_share": 0.18,
+   "cuts": 21,
+   "median_shot": 2.4,
+   "caption_y": 0.706,
+   "caption_h": 0.048
+  },
+  "mine-salting": {
+   "duration": 61.1,
+   "lufs": -14.1,
+   "motion": 9.0,
+   "static_share": 0.11,
+   "cuts": 24,
+   "median_shot": 1.58,
+   "caption_y": 0.703,
+   "caption_h": 0.048
+  },
+  "drivers-filming": {
+   "duration": 62.2,
+   "lufs": -14.1,
+   "motion": 6.0,
+   "static_share": 0.16,
+   "cuts": 13,
+   "median_shot": 2.4,
+   "caption_y": 0.703,
+   "caption_h": 0.048
+  }
+ },
+ "first_result_video": {
+  "boxer": {
+   "duration": 66.6,
+   "lufs": -14.0,
+   "motion": 5.1,
+   "static_share": 0.28,
+   "cuts": 35
+  }
+ },
+ "ranges": {
+  "duration": [
+   60.0,
+   70.0
+  ],
+  "lufs": [
+   -15.0,
+   -13.0
+  ],
+  "motion": [
+   6.0,
+   13.08
+  ],
+  "static_share": [
+   0.0,
+   0.22
+  ],
+  "cuts": [
+   4.0,
+   28.0
+  ],
+  "median_shot": [
+   0.728,
+   14.025
+  ],
+  "caption_y": [
+   0.663,
+   0.746
+  ],
+  "caption_h": [
+   0.036,
+   0.06
+  ]
+ },
+ "provisional": []
+}

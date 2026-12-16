@@ -1,0 +1,42 @@
+{
+ "ambience": {
+  "prompt": "hot dry countryside road outdoors, insects buzzing, light wind, gravel underfoot, no voices",
+  "seconds": 10
+ },
+ "horn": {
+  "prompt": "antique brass bulb car horn, two short cheerful honks",
+  "seconds": 1
+ },
+ "engine": {
+  "prompt": "very old petrol motorcar engine chugging and rattling on a gravel road",
+  "seconds": 2
+ },
+ "breakdown": {
+  "prompt": "old car engine sputtering, one loud backfire bang, then steam hiss",
+  "seconds": 1.5
+ },
+ "shine": {
+  "prompt": "single bright metallic chime with a short sparkle",
+  "seconds": 0.8
+ },
+ "twang": {
+  "prompt": "cartoon tight rubber band twang, muscle cramp",
+  "seconds": 0.8
+ },
+ "dust": {
+  "prompt": "gust of gritty dust and sand swirling past",
+  "seconds": 1.2
+ },
+ "whoosh": {
+  "prompt": "fast cartoon air whoosh",
+  "seconds": 0.8
+ },
+ "applause": {
+  "prompt": "large outdoor crowd applause, clapping hands only, no voices",
+  "seconds": 2
+ },
+ "thud": {
+  "prompt": "deep wooden thud with a tense tail, single hit",
+  "seconds": 1
+ }
+}
