@@ -1,0 +1,11 @@
+{
+ "ambience": {"prompt": "old wooden London tavern at night, fireplace crackle, soft rain on window, cups and creaking boards", "seconds": 10},
+ "mug": {"prompt": "heavy pewter mug set down on a wooden table, single thud", "seconds": 0.8},
+ "whoosh": {"prompt": "fast cartoon air whoosh", "seconds": 0.8},
+ "coins": {"prompt": "handful of heavy coins dropping and clinking on wood", "seconds": 1.2},
+ "clank": {"prompt": "hand coin press slamming metal die, single sharp clank", "seconds": 1},
+ "shine": {"prompt": "short bright metallic shimmer ding", "seconds": 1},
+ "chains": {"prompt": "iron chains rattling in a stone cell", "seconds": 1.5},
+ "quill": {"prompt": "quill pen scratching quickly on thick paper", "seconds": 1.2},
+ "gavel": {"prompt": "wooden gavel striking a block once in a large wooden hall", "seconds": 1}
+}

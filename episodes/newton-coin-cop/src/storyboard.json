@@ -1,0 +1,1502 @@
+{
+ "topic": "Isaac Newton memburu William Chaloner",
+ "aliases": [
+  "newton coin cop",
+  "william chaloner",
+  "chaloner",
+  "newton pemalsu koin"
+ ],
+ "shots": [
+  {
+   "cue": "Penemu hukum gravitasi",
+   "set": "kedai",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0.3
+     ],
+     "coat": "#5a4630",
+     "face": "smug",
+     "act": "work",
+     "turn": 0,
+     "apple": true,
+     "outfit": "hood",
+     "beats": [
+      {
+       "at": 0.45,
+       "face": "neutral",
+       "turn": 0.3
+      },
+      {
+       "at": 0.75,
+       "face": "smug",
+       "turn": -0.15
+      }
+     ]
+    },
+    {
+     "at": [
+      -0.55,
+      0,
+      -1.1
+     ],
+     "coat": "#6f6a52",
+     "face": "happy",
+     "act": "work",
+     "turn": 0.5,
+     "outfit": "ragged",
+     "beats": [
+      {
+       "at": 0.55,
+       "turn": 0.75
+      }
+     ]
+    }
+   ],
+   "sfx": "mug"
+  },
+  {
+   "cue": "Dia Isaac Newton",
+   "set": "kedai",
+   "cam": {
+    "size": "medium",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0.35
+     ],
+     "coat": "#5a4630",
+     "face": "neutral",
+     "act": "work",
+     "turn": 0,
+     "outfit": "hood",
+     "beats": [
+      {
+       "at": 0.32,
+       "outfit": "newton",
+       "face": "smug"
+      },
+      {
+       "at": 0.66,
+       "act": "point"
+      }
+     ]
+    },
+    {
+     "at": [
+      -0.9,
+      0,
+      -0.5
+     ],
+     "coat": "#8c4a6e",
+     "face": "happy",
+     "act": "laugh",
+     "turn": 0.5,
+     "outfit": "bonnet",
+     "beats": [
+      {
+       "at": 0.45,
+       "act": "idle",
+       "face": "shocked"
+      }
+     ]
+    },
+    {
+     "at": [
+      0.9,
+      0,
+      -0.4
+     ],
+     "coat": "#6f6a52",
+     "face": "neutral",
+     "act": "work",
+     "turn": -0.6,
+     "outfit": "ragged",
+     "beats": [
+      {
+       "at": 0.4,
+       "face": "shocked",
+       "hands": {
+        "l": [
+         -0.3,
+         1.45,
+         0.3
+        ],
+        "r": [
+         0.3,
+         1.45,
+         0.3
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "join": "dissolve"
+  },
+  {
+   "cue": "Buruannya William Chaloner",
+   "set": "mint",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0.3
+     ],
+     "coat": "#157a7e",
+     "face": "smug",
+     "act": "idle",
+     "turn": 0,
+     "coin": true,
+     "outfit": "chaloner",
+     "beats": [
+      {
+       "at": 0.3,
+       "hands": {
+        "l": [
+         -0.4,
+         0.7,
+         0.1
+        ],
+        "r": [
+         0.3,
+         1.3,
+         0.45
+        ]
+       }
+      },
+      {
+       "at": 0.7,
+       "face": "happy",
+       "turn": -0.25
+      }
+     ]
+    }
+   ],
+   "join": "whip",
+   "sfx": "whoosh"
+  },
+  {
+   "cue": "pemalsu koin paling",
+   "set": "mint",
+   "cam": {
+    "size": "medium",
+    "move": "track"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.75,
+      0,
+      0.4
+     ],
+     "coat": "#157a7e",
+     "face": "smug",
+     "act": "walk",
+     "turn": 0.8,
+     "coin": true,
+     "outfit": "chaloner",
+     "beats": [
+      {
+       "at": 0.05,
+       "to": [
+        0.25,
+        0,
+        0.5
+       ]
+      },
+      {
+       "at": 0.65,
+       "act": "point",
+       "turn": 0,
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "at": [
+      0.95,
+      0,
+      -0.7
+     ],
+     "coat": "#3d5a80",
+     "face": "neutral",
+     "act": "work",
+     "turn": -0.4,
+     "outfit": "engraver",
+     "beats": [
+      {
+       "at": 0.5,
+       "face": "happy",
+       "turn": -0.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "Saat itu",
+   "set": "mint",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [],
+   "sfx": "coins",
+   "show": "KoinSepuluh"
+  },
+  {
+   "cue": "Chaloner mencetak koin",
+   "set": "mint",
+   "cam": {
+    "size": "medium",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.55,
+      0,
+      0.2
+     ],
+     "coat": "#157a7e",
+     "face": "smug",
+     "act": "work",
+     "turn": 0.6,
+     "outfit": "chaloner",
+     "beats": [
+      {
+       "at": 0.5,
+       "face": "angry"
+      },
+      {
+       "at": 0.75,
+       "face": "smug",
+       "act": "point"
+      }
+     ]
+    },
+    {
+     "at": [
+      0.55,
+      0,
+      0.1
+     ],
+     "coat": "#3d5a80",
+     "face": "neutral",
+     "act": "work",
+     "turn": -0.6,
+     "outfit": "engraver",
+     "beats": [
+      {
+       "at": 0.45,
+       "face": "happy",
+       "turn": -0.2
+      }
+     ]
+    }
+   ],
+   "sfx": "clank"
+  },
+  {
+   "cue": "lalu menyepuhnya jadi",
+   "set": "mint",
+   "cam": {
+    "size": "close",
+    "move": "pull"
+   },
+   "cast": [],
+   "join": "dissolve",
+   "sfx": "shine",
+   "show": "KoinSepuh"
+  },
+  {
+   "cue": "Hasilnya rumah mewah",
+   "set": "mint",
+   "cam": {
+    "size": "wide",
+    "move": "crane"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0.8
+     ],
+     "coat": "#157a7e",
+     "face": "happy",
+     "act": "laugh",
+     "turn": 0,
+     "outfit": "chaloner",
+     "beats": [
+      {
+       "at": 0.35,
+       "to": [
+        -0.4,
+        0,
+        1.2
+       ]
+      },
+      {
+       "at": 0.65,
+       "act": "panic",
+       "turn": 0.4
+      }
+     ]
+    },
+    {
+     "at": [
+      1.15,
+      0,
+      0.3
+     ],
+     "coat": "#8c4a6e",
+     "face": "happy",
+     "act": "point",
+     "turn": -0.6,
+     "outfit": "bonnet",
+     "beats": [
+      {
+       "at": 0.3,
+       "act": "point"
+      }
+     ]
+    },
+    {
+     "at": [
+      -1.45,
+      0,
+      -0.3
+     ],
+     "coat": "#2f4858",
+     "face": "shocked",
+     "act": "idle",
+     "turn": 0.6,
+     "outfit": "gent",
+     "beats": [
+      {
+       "at": 0.5,
+       "face": "happy",
+       "act": "laugh"
+      }
+     ]
+    }
+   ],
+   "join": "dissolve",
+   "sfx": "coins",
+   "show": "HujanKoin"
+  },
+  {
+   "cue": "Orang tertawa",
+   "set": "kedai",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.55,
+      0,
+      0.2
+     ],
+     "coat": "#2f4858",
+     "face": "happy",
+     "act": "laugh",
+     "turn": 0.45,
+     "outfit": "gent",
+     "beats": [
+      {
+       "at": 0.6,
+       "act": "point",
+       "turn": 0.1
+      }
+     ]
+    },
+    {
+     "at": [
+      0.55,
+      0,
+      0.2
+     ],
+     "coat": "#8a3b2f",
+     "face": "happy",
+     "act": "laugh",
+     "turn": -0.45,
+     "outfit": "gent",
+     "beats": [
+      {
+       "at": 0.35,
+       "act": "point",
+       "turn": -1.0
+      },
+      {
+       "at": 0.7,
+       "act": "laugh",
+       "turn": -0.2
+      }
+     ]
+    }
+   ],
+   "join": "whip"
+  },
+  {
+   "cue": "Newton menangkapnya",
+   "set": "mint",
+   "cam": {
+    "size": "medium",
+    "move": "track"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.65,
+      0,
+      0.3
+     ],
+     "coat": "#6d2348",
+     "face": "angry",
+     "act": "point",
+     "turn": 0.8,
+     "outfit": "newton",
+     "beats": [
+      {
+       "at": 0.3,
+       "to": [
+        -0.4,
+        0,
+        0.4
+       ]
+      }
+     ]
+    },
+    {
+     "at": [
+      0.55,
+      0,
+      0.2
+     ],
+     "coat": "#157a7e",
+     "face": "shocked",
+     "act": "idle",
+     "turn": -0.7,
+     "outfit": "chaloner",
+     "beats": [
+      {
+       "at": 0.3,
+       "act": "panic",
+       "to": [
+        0.75,
+        0,
+        0.1
+       ]
+      }
+     ]
+    }
+   ],
+   "join": "whip",
+   "sfx": "whoosh"
+  },
+  {
+   "cue": "Tapi Chaloner menyuap",
+   "set": "penjara",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.6,
+      0,
+      0.2
+     ],
+     "coat": "#157a7e",
+     "face": "smug",
+     "act": "point",
+     "turn": 0.8,
+     "coin": true,
+     "outfit": "chaloner",
+     "beats": [
+      {
+       "at": 0.45,
+       "act": "idle",
+       "coin": false
+      },
+      {
+       "at": 0.72,
+       "act": "laugh",
+       "face": "happy",
+       "turn": 0.2
+      }
+     ]
+    },
+    {
+     "at": [
+      0.55,
+      0,
+      0.2
+     ],
+     "coat": "#6f6a52",
+     "face": "neutral",
+     "act": "work",
+     "turn": -0.8,
+     "outfit": "ragged",
+     "beats": [
+      {
+       "at": 0.35,
+       "face": "happy",
+       "coin": true
+      },
+      {
+       "at": 0.55,
+       "to": [
+        1.9,
+        0,
+        0.9
+       ],
+       "turn": 1.4,
+       "act": "walk"
+      }
+     ]
+    }
+   ],
+   "sfx": "coins"
+  },
+  {
+   "cue": "Jadi Newton mengganti",
+   "set": "mint",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0.3
+     ],
+     "coat": "#6d2348",
+     "face": "angry",
+     "act": "work",
+     "turn": 0,
+     "outfit": "newton",
+     "beats": [
+      {
+       "at": 0.45,
+       "face": "neutral",
+       "turn": 0.3
+      },
+      {
+       "at": 0.68,
+       "face": "smug",
+       "act": "point",
+       "turn": -0.2
+      }
+     ]
+    }
+   ],
+   "join": "dissolve"
+  },
+  {
+   "cue": "Konon dia menyamar",
+   "set": "kedai",
+   "cam": {
+    "size": "wide",
+    "move": "track"
+   },
+   "cast": [
+    {
+     "at": [
+      -1.5,
+      0,
+      0.7
+     ],
+     "coat": "#5a4630",
+     "face": "smug",
+     "act": "walk",
+     "turn": 1.2,
+     "outfit": "hood",
+     "beats": [
+      {
+       "at": 0.05,
+       "to": [
+        0.5,
+        0,
+        0.9
+       ]
+      },
+      {
+       "at": 0.8,
+       "turn": 0,
+       "act": "idle"
+      }
+     ]
+    },
+    {
+     "at": [
+      -0.9,
+      0,
+      -0.9
+     ],
+     "coat": "#2f4858",
+     "face": "neutral",
+     "act": "work",
+     "turn": 0.6,
+     "outfit": "gent",
+     "beats": [
+      {
+       "at": 0.45,
+       "face": "shocked",
+       "turn": -0.3
+      }
+     ]
+    },
+    {
+     "at": [
+      1.3,
+      0,
+      -0.3
+     ],
+     "coat": "#8c4a6e",
+     "face": "neutral",
+     "act": "work",
+     "turn": -0.6,
+     "outfit": "bonnet",
+     "beats": [
+      {
+       "at": 0.55,
+       "face": "smug",
+       "turn": -1.2
+      }
+     ]
+    }
+   ],
+   "join": "whip"
+  },
+  {
+   "cue": "Dia membayar informan",
+   "set": "kedai",
+   "cam": {
+    "size": "close",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.3,
+      0,
+      0.15
+     ],
+     "coat": "#5a4630",
+     "face": "smug",
+     "act": "point",
+     "turn": 0.7,
+     "coin": true,
+     "outfit": "hood",
+     "beats": [
+      {
+       "at": 0.5,
+       "act": "idle",
+       "coin": false,
+       "turn": 0.35
+      }
+     ]
+    },
+    {
+     "at": [
+      0.34,
+      0,
+      0.1
+     ],
+     "coat": "#8c4a6e",
+     "face": "neutral",
+     "act": "idle",
+     "turn": -0.7,
+     "outfit": "bonnet",
+     "beats": [
+      {
+       "at": 0.5,
+       "face": "happy",
+       "coin": true,
+       "hands": {
+        "l": [
+         -0.15,
+         1.2,
+         0.4
+        ],
+        "r": [
+         0.3,
+         0.7,
+         0.1
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "sfx": "coins"
+  },
+  {
+   "cue": "Dia mencatat pengakuan",
+   "set": "mint",
+   "cam": {
+    "size": "medium",
+    "move": "drift"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.6,
+      0,
+      0.2
+     ],
+     "coat": "#6d2348",
+     "face": "smug",
+     "act": "work",
+     "turn": 0.7,
+     "outfit": "newton",
+     "beats": [
+      {
+       "at": 0.6,
+       "face": "neutral"
+      }
+     ]
+    },
+    {
+     "at": [
+      0.6,
+      0,
+      0.2
+     ],
+     "coat": "#6f6a52",
+     "face": "neutral",
+     "act": "idle",
+     "turn": -0.7,
+     "outfit": "ragged",
+     "beats": [
+      {
+       "at": 0.25,
+       "hands": {
+        "l": [
+         -0.55,
+         1.3,
+         0.3
+        ],
+        "r": [
+         0.55,
+         1.0,
+         0.3
+        ]
+       }
+      },
+      {
+       "at": 0.55,
+       "face": "shocked",
+       "hands": {
+        "l": [
+         -0.3,
+         1.0,
+         0.4
+        ],
+        "r": [
+         0.5,
+         1.5,
+         0.3
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "join": "dissolve",
+   "sfx": "quill"
+  },
+  {
+   "cue": "tukang ukir",
+   "set": "mint",
+   "cam": {
+    "size": "wide",
+    "move": "pull"
+   },
+   "cast": [
+    {
+     "at": [
+      -1.7,
+      0,
+      0.2
+     ],
+     "coat": "#3d5a80",
+     "face": "neutral",
+     "act": "walk",
+     "turn": 1,
+     "outfit": "engraver",
+     "beats": [
+      {
+       "at": 0.05,
+       "to": [
+        -0.9,
+        0,
+        0.6
+       ]
+      },
+      {
+       "at": 0.6,
+       "act": "point",
+       "turn": 0.3,
+       "face": "smug"
+      }
+     ]
+    },
+    {
+     "at": [
+      0.1,
+      0,
+      0.3
+     ],
+     "coat": "#8c4a6e",
+     "face": "neutral",
+     "act": "work",
+     "turn": 0,
+     "outfit": "bonnet",
+     "beats": [
+      {
+       "at": 0.45,
+       "face": "angry",
+       "act": "point"
+      }
+     ]
+    },
+    {
+     "at": [
+      1.3,
+      0,
+      0.5
+     ],
+     "coat": "#5b2a4a",
+     "face": "smug",
+     "act": "point",
+     "turn": -0.5,
+     "beats": [
+      {
+       "at": 0.55,
+       "turn": -1.0,
+       "act": "idle"
+      }
+     ],
+     "who": "inspector"
+    }
+   ]
+  },
+  {
+   "cue": "Teman satu sel",
+   "set": "penjara",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0.25,
+      0,
+      0.45
+     ],
+     "coat": "#6f6a52",
+     "face": "smug",
+     "act": "idle",
+     "turn": -0.3,
+     "outfit": "ragged",
+     "beats": [
+      {
+       "at": 0.2,
+       "hands": {
+        "l": [
+         -0.1,
+         1.4,
+         0.5
+        ],
+        "r": [
+         0.45,
+         0.65,
+         0.1
+        ]
+       }
+      },
+      {
+       "at": 0.65,
+       "turn": 0.15,
+       "face": "neutral"
+      }
+     ]
+    },
+    {
+     "at": [
+      -0.42,
+      0,
+      -0.7
+     ],
+     "coat": "#157a7e",
+     "face": "angry",
+     "act": "idle",
+     "turn": 0.4,
+     "outfit": "chaloner",
+     "beats": [
+      {
+       "at": 0.6,
+       "face": "shocked",
+       "turn": 1.0
+      }
+     ]
+    }
+   ],
+   "join": "dissolve"
+  },
+  {
+   "cue": "Chaloner panik",
+   "set": "penjara",
+   "cam": {
+    "size": "medium",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0.4
+     ],
+     "coat": "#157a7e",
+     "face": "shocked",
+     "act": "idle",
+     "turn": 0,
+     "outfit": "chaloner",
+     "beats": [
+      {
+       "at": 0.3,
+       "face": "happy",
+       "act": "laugh",
+       "turn": 0.9,
+       "to": [
+        0.45,
+        0,
+        0.6
+       ]
+      },
+      {
+       "at": 0.62,
+       "face": "angry",
+       "act": "panic",
+       "turn": -0.9,
+       "to": [
+        -0.45,
+        0,
+        0.6
+       ]
+      }
+     ]
+    },
+    {
+     "at": [
+      0.95,
+      0,
+      -0.7
+     ],
+     "coat": "#6f6a52",
+     "face": "shocked",
+     "act": "work",
+     "turn": -0.5,
+     "outfit": "ragged",
+     "beats": [
+      {
+       "at": 0.5,
+       "face": "neutral",
+       "turn": -1.0
+      }
+     ]
+    }
+   ],
+   "sfx": "chains"
+  },
+  {
+   "cue": "Kau lihat",
+   "set": "sidang",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.6,
+      0,
+      0.3
+     ],
+     "coat": "#5b2a4a",
+     "face": "neutral",
+     "act": "point",
+     "turn": 0.6,
+     "beats": [
+      {
+       "at": 0.6,
+       "face": "smug",
+       "act": "idle",
+       "turn": 0.2
+      }
+     ],
+     "who": "inspector"
+    },
+    {
+     "at": [
+      0.6,
+      0,
+      0.2
+     ],
+     "coat": "#6f6a52",
+     "face": "neutral",
+     "act": "panic",
+     "turn": -0.6,
+     "outfit": "ragged",
+     "beats": [
+      {
+       "at": 0.4,
+       "face": "happy",
+       "coin": true,
+       "act": "point"
+      }
+     ]
+    }
+   ],
+   "join": "dissolve"
+  },
+  {
+   "cue": "Delapan saksi dari",
+   "set": "sidang",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [],
+   "sfx": "whoosh",
+   "show": "PapanSaksi"
+  },
+  {
+   "cue": "Seperti jaring ikan",
+   "set": "sidang",
+   "cam": {
+    "size": "close",
+    "move": "orbit"
+   },
+   "cast": [],
+   "join": "dissolve",
+   "show": "JaringIkan"
+  },
+  {
+   "cue": "Juri cuma butuh",
+   "set": "sidang",
+   "cam": {
+    "size": "wide",
+    "move": "crane"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0.55,
+      -1.3
+     ],
+     "coat": "#a3202c",
+     "face": "neutral",
+     "act": "idle",
+     "turn": 0,
+     "outfit": "judge",
+     "beats": [
+      {
+       "at": 0.5,
+       "face": "angry"
+      }
+     ]
+    },
+    {
+     "at": [
+      -1.35,
+      0,
+      0.2
+     ],
+     "coat": "#2f4858",
+     "face": "shocked",
+     "act": "idle",
+     "turn": 0.7,
+     "outfit": "gent",
+     "beats": [
+      {
+       "at": 0.4,
+       "act": "point"
+      },
+      {
+       "at": 0.7,
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "at": [
+      1.35,
+      0,
+      0.2
+     ],
+     "coat": "#8c4a6e",
+     "face": "shocked",
+     "act": "idle",
+     "turn": -0.7,
+     "outfit": "bonnet",
+     "beats": [
+      {
+       "at": 0.55,
+       "act": "point",
+       "face": "angry"
+      }
+     ]
+    },
+    {
+     "at": [
+      0.3,
+      0,
+      0.9
+     ],
+     "coat": "#157a7e",
+     "face": "angry",
+     "act": "idle",
+     "turn": -0.2,
+     "outfit": "chaloner",
+     "beats": [
+      {
+       "at": 0.6,
+       "face": "shocked",
+       "act": "panic"
+      }
+     ]
+    }
+   ],
+   "join": "dissolve"
+  },
+  {
+   "cue": "Bersalah",
+   "set": "sidang",
+   "cam": {
+    "size": "medium",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0.55,
+      -1.1
+     ],
+     "coat": "#a3202c",
+     "face": "angry",
+     "act": "idle",
+     "turn": 0,
+     "outfit": "judge",
+     "beats": [
+      {
+       "at": 0.0,
+       "hands": {
+        "l": [
+         -0.45,
+         0.9,
+         0.2
+        ],
+        "r": [
+         0.6,
+         1.8,
+         0.3
+        ]
+       }
+      },
+      {
+       "at": 0.3,
+       "hands": {
+        "l": [
+         -0.45,
+         0.9,
+         0.2
+        ],
+        "r": [
+         0.45,
+         0.8,
+         0.65
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "at": [
+      0.6,
+      0,
+      0.5
+     ],
+     "coat": "#157a7e",
+     "face": "shocked",
+     "act": "idle",
+     "turn": -0.5,
+     "outfit": "chaloner",
+     "beats": [
+      {
+       "at": 0.3,
+       "act": "panic"
+      }
+     ]
+    }
+   ],
+   "sfx": "gavel"
+  },
+  {
+   "cue": "Nice try kentang",
+   "set": "sidang",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      -0.28,
+      0,
+      0.45
+     ],
+     "coat": "#5b2a4a",
+     "face": "smug",
+     "act": "work",
+     "turn": 0.35,
+     "beats": [
+      {
+       "at": 0.45,
+       "act": "idle",
+       "turn": -0.05
+      }
+     ],
+     "who": "inspector"
+    },
+    {
+     "at": [
+      0.38,
+      0,
+      -0.45
+     ],
+     "coat": "#157a7e",
+     "face": "shocked",
+     "act": "panic",
+     "turn": -0.4,
+     "outfit": "chaloner",
+     "beats": [
+      {
+       "at": 0.5,
+       "face": "angry"
+      }
+     ]
+    }
+   ],
+   "sfx": "stamp"
+  },
+  {
+   "cue": "Chaloner menulis surat",
+   "set": "penjara",
+   "cam": {
+    "size": "close",
+    "move": "drift"
+   },
+   "cast": [],
+   "join": "dissolve",
+   "sfx": "quill",
+   "show": "SuratAmpun"
+  },
+  {
+   "cue": "Newton tidak pernah",
+   "set": "mint",
+   "cam": {
+    "size": "close",
+    "move": "pull"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0.3
+     ],
+     "coat": "#6d2348",
+     "face": "neutral",
+     "act": "idle",
+     "turn": 0,
+     "outfit": "newton",
+     "beats": [
+      {
+       "at": 0.35,
+       "turn": 1.1
+      },
+      {
+       "at": 0.65,
+       "turn": 2.7,
+       "to": [
+        0.2,
+        0,
+        -0.4
+       ]
+      }
+     ]
+    }
+   ],
+   "join": "dissolve"
+  },
+  {
+   "cue": "Jadi kalau ilmuwan",
+   "set": "kedai",
+   "cam": {
+    "size": "wide",
+    "move": "orbit"
+   },
+   "cast": [
+    {
+     "at": [
+      -1.1,
+      0,
+      0.8
+     ],
+     "coat": "#5a4630",
+     "face": "neutral",
+     "act": "point",
+     "turn": 0.8,
+     "outfit": "hood",
+     "beats": [
+      {
+       "at": 0.05,
+       "to": [
+        -0.45,
+        0,
+        0.7
+       ]
+      },
+      {
+       "at": 0.6,
+       "face": "smug",
+       "turn": 0,
+       "act": "idle"
+      }
+     ]
+    },
+    {
+     "at": [
+      0.75,
+      0,
+      0.5
+     ],
+     "coat": "#5b2a4a",
+     "face": "happy",
+     "act": "idle",
+     "turn": -0.5,
+     "beats": [
+      {
+       "at": 0.6,
+       "face": "smug",
+       "act": "point"
+      }
+     ],
+     "who": "inspector"
+    },
+    {
+     "at": [
+      1.5,
+      0,
+      -0.9
+     ],
+     "coat": "#8c4a6e",
+     "face": "happy",
+     "act": "laugh",
+     "turn": -0.5,
+     "outfit": "bonnet",
+     "beats": [
+      {
+       "at": 0.6,
+       "act": "idle"
+      }
+     ]
+    }
+   ],
+   "join": "dissolve"
+  },
+  {
+   "cue": "Mungkin kamu sedang",
+   "set": "kedai",
+   "cam": {
+    "size": "close",
+    "move": "push"
+   },
+   "cast": [
+    {
+     "at": [
+      0,
+      0,
+      0.45
+     ],
+     "coat": "#5a4630",
+     "face": "neutral",
+     "act": "work",
+     "turn": 0,
+     "apple": true,
+     "outfit": "hood",
+     "beats": [
+      {
+       "at": 0.3,
+       "face": "smug",
+       "turn": 0
+      },
+      {
+       "at": 0.7,
+       "act": "point",
+       "turn": -0.2
+      }
+     ]
+    },
+    {
+     "at": [
+      0.6,
+      0,
+      -1.1
+     ],
+     "coat": "#6f6a52",
+     "face": "shocked",
+     "act": "idle",
+     "turn": -0.5,
+     "outfit": "ragged",
+     "beats": [
+      {
+       "at": 0.5,
+       "act": "panic"
+      }
+     ]
+    }
+   ],
+   "sfx": "mug"
+  }
+ ]
+}
